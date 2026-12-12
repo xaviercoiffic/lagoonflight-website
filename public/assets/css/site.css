@@ -655,6 +655,9 @@ html.lenis, html.lenis body { height: auto; scroll-behavior: auto; }
   .close-window::after { background: linear-gradient(to top, rgba(0, 30, 48, .92) 0%, rgba(0, 30, 48, .8) 55%, rgba(0, 30, 48, .35) 85%, rgba(0, 30, 48, .15)); }
 }
 html { overflow-x: clip; }
+.rail-incl { margin-top: 18px; display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px 8px 10px; border-radius: 999px; background: rgba(0, 164, 155, .1); font: 600 .9rem/1.3 var(--body); color: var(--teal-ink); }
+.rail-incl svg { flex: none; width: 20px; height: 20px; color: var(--teal); }
+.rail-incl b { font-weight: 800; color: var(--navy); }
 .rail-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: inset(50%); white-space: nowrap; margin-top: 4px; font-size: .88rem; font-weight: 700; color: var(--navy); }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1226,7 +1229,7 @@ html { overflow-x: clip; }
   .picker .btn { justify-self: auto; }
 }
 @media (max-width: 680px) { .picker-go { justify-items: stretch; text-align: center; } }
-@media (min-width: 1101px) and (max-width: 1500px) { .picker .stop-name { display: none; } }
+@media (min-width: 1101px) and (max-width: 1500px) { .picker .stop-name, .picker .stop-min span { display: none; } }
 
 /* Reviews head on phones: sources on their own line, arrows to the right of the heading row. */
 @media (max-width: 680px) {
