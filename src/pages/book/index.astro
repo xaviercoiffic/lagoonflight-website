@@ -157,6 +157,37 @@ import Base from '../../layouts/Base.astro';
         </form>
 
         <div class="book-result" id="book-result" tabindex="-1" hidden>
+          <div class="book-done" data-out="done" hidden>
+            <div class="done-head">
+              <span class="done-tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span>
+              <div>
+                <h2 class="done-title" id="done-title">Request received</h2>
+                <p class="done-note">We'll confirm your flight time by email or WhatsApp.</p>
+              </div>
+            </div>
+            <article class="pass" aria-labelledby="done-title">
+              <div class="pass-main">
+                <div class="pass-top">
+                  <img src="/assets/img/logo-mark.png" width="640" height="243" alt="LagoonFLIGHT">
+                  <span>Boarding pass</span>
+                </div>
+                <dl class="pass-grid">
+                  <div class="pass-wide"><dt>Passenger</dt><dd data-out="p-name"></dd></div>
+                  <div><dt>Date</dt><dd data-out="p-date"></dd></div>
+                  <div><dt>Departs</dt><dd>Le Morne lagoon</dd></div>
+                  <div><dt>Boarding</dt><dd>Time to confirm</dd></div>
+                  <div><dt>Seats</dt><dd data-out="p-seats"></dd></div>
+                </dl>
+                <ul class="pass-flights" data-out="p-flights"></ul>
+                <p class="pass-pay"><svg aria-hidden="true"><use href="#i-beach"/></svg><span><b data-out="p-total"></b> to pay on the beach, on the day</span></p>
+              </div>
+              <div class="pass-stub">
+                <p class="pass-wish">Looking forward to seeing you on board, <b data-out="p-first"></b>.</p>
+                <p class="pass-ref"><small>Booking ref.</small><b data-out="p-ref"></b></p>
+                <svg class="pass-code" data-out="p-code" aria-hidden="true" preserveAspectRatio="none"></svg>
+              </div>
+            </article>
+          </div>
           <div class="book-result-head">
             <p class="eyebrow" data-out="result-kicker">Almost done</p>
             <h2 class="h-section" id="result-title" data-out="result-title">Your request <strong>is ready.</strong></h2>
@@ -166,7 +197,7 @@ import Base from '../../layouts/Base.astro';
             <a class="reach reach-wa" id="send-wa" href="https://wa.me/23059752424"><svg aria-hidden="true"><use href="#i-chat"/></svg><span><small>Send by WhatsApp</small>+230 5975 2424</span><svg class="reach-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             <a class="reach" id="send-mail" href="mailto:info@lagoonflight.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><span><small>Send by email</small>info@lagoonflight.com</span><svg class="reach-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
-          <div class="book-recap">
+          <div class="book-recap" data-out="recap-box">
             <h3 data-out="recap-title">What we receive</h3>
             <pre class="book-recap-text" data-out="recap"></pre>
           </div>

@@ -493,8 +493,14 @@ const TURNSTILE_SITEKEY = '';
   }
 
   /* ---- the request ---------------------------------------------------- */
+  // One id per form fill, so a retry after a timeout is the same request on the server (contract §5).
+  let requestId = '';
+  const newId = () => (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+    : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => { const r = Math.random() * 16 | 0; return (c === 'x' ? r : (r & 3) | 8).toString(16); });
   function payload() {
+    if (!requestId) requestId = newId();
     return {
+      request_id: requestId,
       date: dateInput.value,
       flights: state.flights.map((f, fi) => ({ id: fi + 1, product: f.tour, type: f.type, passengers: f.pax.map(p => ({ name: p.name.trim(), weight_kg: Number(p.weight) })) })),
       contact: { name: $('#c-name').value.trim(), email: $('#c-email').value.trim(), whatsapp: tel($('#c-wa')), language: (document.documentElement.lang || 'en').slice(0, 2) },
@@ -528,7 +534,40 @@ const TURNSTILE_SITEKEY = '';
   }
 
   const result = $('#book-result');
-  function showResult(mode, b) {
+  // The booking reference shown on the pass: the server's `reference` when it sends one,
+  // otherwise a short form of request_id (the office can find the request by it).
+  const shortRef = id => 'LF-' + id.replace(/-/g, '').slice(0, 8).toUpperCase();
+  // Decorative barcode drawn from the reference, so the same booking always gets the same bars.
+  function barcode(svg, ref) {
+    let seed = [...ref].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+    const rnd = () => (seed = (seed * 1103515245 + 12345) >>> 0) / 4294967296;
+    let x = 0, bars = '';
+    while (x < 200) { const w = 1 + Math.floor(rnd() * 3); bars += `<rect x="${x}" width="${w}" height="40"/>`; x += w + 1 + Math.floor(rnd() * 3); }
+    svg.setAttribute('viewBox', `0 0 ${x} 40`);
+    svg.innerHTML = bars;
+  }
+  function fillPass(b, ref) {
+    const p = price();
+    const n = b.flights.reduce((a, f) => a + f.passengers.length, 0);
+    out('p-name', el => { el.textContent = b.contact.name; });
+    out('p-first', el => { el.textContent = b.contact.name.split(/\s+/)[0]; });
+    out('p-date', el => { el.textContent = longDate(parseISO(b.date)); });
+    out('p-seats', el => { el.textContent = String(n); });
+    out('p-total', el => { el.textContent = euro(p.total); });
+    out('p-ref', el => { el.textContent = ref; });
+    out('p-code', el => barcode(el, ref));
+    out('p-flights', el => {
+      el.innerHTML = '';
+      b.flights.forEach(f => {
+        const t = TOURS[f.product];
+        const li = document.createElement('li');
+        const name = document.createElement('b'); name.textContent = t.name;
+        const meta = document.createElement('span'); meta.textContent = `${t.min} min · ${f.type === 'duo' ? 'Duo' : 'Single'} · ${f.passengers.map(x => x.name).join(' & ')}`;
+        li.append(name, meta); el.append(li);
+      });
+    });
+  }
+  function showResult(mode, b, ref) {
     const text = recapText(b);
     out('recap', el => { el.textContent = text; });
     const wa = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
@@ -537,6 +576,11 @@ const TURNSTILE_SITEKEY = '';
     $('#send-wa').href = wa;
     $('#send-mail').href = mail;
     const sent = mode === 'sent';
+    if (sent) fillPass(b, ref || shortRef(b.request_id));
+    out('done', el => { el.hidden = !sent; });
+    result.querySelector('.book-result-head').hidden = sent;
+    out('recap-box', el => { el.hidden = sent; });
+    form.closest('.book-layout').classList.toggle('is-done', sent);
     out('send-via', el => { el.hidden = sent; });
     out('result-kicker', el => { el.textContent = sent ? 'Request received' : mode === 'failed' ? 'Not sent yet' : 'Almost done'; });
     out('result-title', el => {
@@ -578,7 +622,8 @@ const TURNSTILE_SITEKEY = '';
       if (TURNSTILE_SITEKEY && window.turnstile) b.turnstile_token = window.turnstile.getResponse(turnstileId) || '';
       const r = await fetch(`${BOOKING_API}/requests`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(b) });
       if (!r.ok) throw new Error(String(r.status));
-      showResult('sent', b);
+      const reply = await r.json().catch(() => ({}));
+      showResult('sent', b, typeof reply.reference === 'string' && reply.reference ? reply.reference : '');
     } catch {
       showResult('failed', b);
       if (window.turnstile && turnstileId != null) window.turnstile.reset(turnstileId);
