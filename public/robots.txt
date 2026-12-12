@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /design-kit/
+
+Sitemap: https://lagoonflight.com/sitemap.xml

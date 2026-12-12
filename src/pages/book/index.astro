@@ -1,0 +1,197 @@
+---
+import Base from '../../layouts/Base.astro';
+
+---
+<Base>
+<Fragment slot="head">
+<title>Book a Seaplane Flight | LagoonFLIGHT Mauritius</title>
+<meta name="description" content="Book a seaplane flight over the underwater waterfall at Le Morne, Mauritius. Single or Duo. Choose your date, we confirm your time. Pay on the beach.">
+<link rel="canonical" href="https://lagoonflight.com/book/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Book a seaplane flight | LagoonFLIGHT">
+<meta property="og:description" content="Choose a tour and a date. We confirm your time by WhatsApp or email. Pay on the beach, no deposit.">
+<meta property="og:image" content="https://lagoonflight.com/assets/img/photo/le-morne-waterfall-aerial-1200.jpg">
+</Fragment>
+<Fragment slot="head-end">
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lagoonflight.com/"},{"@type":"ListItem","position":2,"name":"Book a flight"}]}
+</script>
+</Fragment>
+<main id="main">
+  <section class="page-head page-head--short" aria-labelledby="page-title">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span aria-current="page">Book a flight</span></li></ol></nav>
+      <h1 class="h-page" id="page-title">Request <strong>your flight</strong></h1>
+      <p class="lede">Choose your flights and a date.</p>
+    </div>
+  </section>
+
+  <section class="band on-cream book-band" aria-label="Booking request">
+    <div class="wrap book-layout">
+      <div class="book-main">
+        <noscript>
+          <div class="notice is-warm book-noscript">
+            <svg aria-hidden="true"><use href="#i-chat"/></svg>
+            <div>
+              <p><strong>This form needs JavaScript.</strong> Send us your request by WhatsApp or email instead: tour, Single or Duo, date, each passenger's name and weight, and where you're staying.</p>
+              <div class="reach-list" style="margin-top:14px">
+                <a class="reach reach-wa" href="https://wa.me/23059752424"><svg aria-hidden="true"><use href="#i-chat"/></svg><span><small>WhatsApp</small>+230 5975 2424</span><svg class="reach-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <a class="reach" href="mailto:info@lagoonflight.com?subject=Booking%20request"><svg aria-hidden="true"><use href="#i-mail"/></svg><span><small>Email</small>info@lagoonflight.com</span><svg class="reach-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </noscript>
+
+        <form class="form book-form" id="book-form" novalidate>
+          <div class="error-summary" id="error-summary" role="alert" tabindex="-1" hidden>
+            <h2>Please check <span data-out="err-count">these fields</span></h2>
+            <ul></ul>
+          </div>
+
+          <div class="fieldset" id="f-flights" role="group" aria-labelledby="flights-title">
+            <h2 class="legend" id="flights-title">Your flights<small>Each flight has its own tour. Every tour flies over the underwater waterfall. Maximum weight 100 kg per passenger. Children from 1 metre tall.</small></h2>
+            <dl class="mode-explain">
+              <div><dt>Single</dt><dd>One passenger with the pilot.</dd></div>
+              <div><dt>Duo</dt><dd>Two seaplanes side by side on the same route, one passenger in each, talking by radio.</dd></div>
+            </dl>
+            <div class="flight-list" id="flight-list"></div>
+            <div class="pax-actions">
+              <button class="btn btn-line btn-sm" type="button" id="add-single"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>Add a single flight</button>
+              <button class="btn btn-line btn-sm" type="button" id="add-duo"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>Add a Duo flight</button>
+            </div>
+            <p class="form-note">Children fly alone with the pilot. Sunset flights are by waiting list only. <a href="/waiting-list/?tour=sunset">Join the waiting list</a></p>
+            <p class="vh" aria-live="polite" data-out="pax-status"></p>
+          </div>
+
+          <fieldset class="fieldset" id="f-date">
+            <legend>Date<small>One day for the whole party.</small></legend>
+            <div class="field field--date" id="field-date">
+              <p class="label" id="date-label">The day you'd like to fly</p>
+              <input type="hidden" id="date" name="date">
+              <div class="cal" id="cal" role="group" aria-labelledby="date-label" aria-describedby="date-hint date-err">
+                <div class="cal-nav">
+                  <button type="button" class="cal-btn" id="cal-prev" aria-label="Previous month"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+                  <button type="button" class="cal-btn" id="cal-next" aria-label="Next month"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+                </div>
+                <div class="cal-months" id="cal-months"></div>
+                <ul class="cal-legend" aria-hidden="true">
+                  <li><i class="lg-available"></i>Available</li>
+                  <li><i class="lg-full"></i>Fully booked</li>
+                  <li><i class="lg-off"></i>Closed</li>
+                </ul>
+                <div class="cal-waitlist" id="cal-full" hidden>
+                  <p class="cal-full-title" data-out="full-title">This day is fully booked.</p>
+                  <p>Join the waiting list and we'll contact you if a place opens up on that day.</p>
+                  <div class="cal-full-actions">
+                    <a class="btn btn-fly btn-sm" href="/waiting-list/"><span>Join the waiting list</span> <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    <button type="button" class="link-arrow" id="cal-full-close">Choose another day</button>
+                  </div>
+                </div>
+                <p class="cal-note" id="cal-note" hidden>Live availability couldn't load. Choose a day and we'll confirm by WhatsApp or email.</p>
+              </div>
+              <p class="vh" aria-live="polite" id="cal-live"></p>
+              <p class="hint" id="date-hint">Closed on Sundays.</p>
+              <p class="err" id="date-err"></p>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset" id="f-contact">
+            <legend>Your contact details</legend>
+            <div class="field" id="field-name">
+              <label for="c-name">Full name</label>
+              <input class="input" id="c-name" name="name" autocomplete="name" required aria-describedby="c-name-err">
+              <p class="err" id="c-name-err"></p>
+            </div>
+            <div class="form-row">
+              <div class="field" id="field-email">
+                <label for="c-email">Email</label>
+                <input class="input" id="c-email" name="email" type="email" autocomplete="email" required aria-describedby="c-email-err">
+                <p class="err" id="c-email-err"></p>
+              </div>
+              <div class="field" id="field-whatsapp">
+                <label for="c-wa">WhatsApp number</label>
+                <input class="input" id="c-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" data-intl placeholder="Your number" required aria-describedby="c-wa-hint c-wa-err">
+                <p class="hint" id="c-wa-hint">Tap the flag to change country.</p>
+                <p class="err" id="c-wa-err"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset" id="f-stay">
+            <legend>Your stay</legend>
+            <div class="field" id="field-place">
+              <label for="s-place">Hotel or area <span class="opt">(optional)</span></label>
+              <input class="input" id="s-place" name="place" autocomplete="off" placeholder="e.g. Le Morne, Bel Ombre, or your hotel">
+            </div>
+            <label class="check" for="s-shuttle">
+              <input type="checkbox" id="s-shuttle" name="shuttle">
+              <span>I'd like the hotel shuttle<small>Subject to availability, paid on the beach. The price is confirmed with your booking.</small></span>
+            </label>
+          </fieldset>
+
+          <fieldset class="fieldset" id="f-message">
+            <legend>Anything else?</legend>
+            <div class="field">
+              <label for="m-text">Message <span class="opt">(optional)</span></label>
+              <textarea class="textarea" id="m-text" name="message" placeholder="A preferred time of day, a special occasion, a question"></textarea>
+            </div>
+          </fieldset>
+
+          <div class="consent" id="field-consent">
+            <label class="check" for="consent">
+              <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-err">
+              <span>I have read the <a href="/terms/" target="_blank" rel="noopener">terms and conditions</a> and the <a href="/privacy/" target="_blank" rel="noopener">privacy policy</a>.</span>
+            </label>
+            <p class="err" id="consent-err">Please confirm you have read the terms and the privacy policy.</p>
+          </div>
+
+          <div id="turnstile" class="turnstile" hidden></div>
+
+          <div class="book-submit">
+            <div class="book-submit-total" aria-hidden="true">
+              <span>Expected price</span>
+              <b data-out="total">€299</b>
+            </div>
+            <button class="btn btn-fly" type="submit" id="book-send">Send booking request <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </form>
+
+        <div class="book-result" id="book-result" tabindex="-1" hidden>
+          <div class="book-result-head">
+            <p class="eyebrow" data-out="result-kicker">Almost done</p>
+            <h2 class="h-section" id="result-title" data-out="result-title">Your request <strong>is ready.</strong></h2>
+            <p class="lede" data-out="result-lede"></p>
+          </div>
+          <div class="reach-list book-send-via" data-out="send-via">
+            <a class="reach reach-wa" id="send-wa" href="https://wa.me/23059752424"><svg aria-hidden="true"><use href="#i-chat"/></svg><span><small>Send by WhatsApp</small>+230 5975 2424</span><svg class="reach-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="reach" id="send-mail" href="mailto:info@lagoonflight.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><span><small>Send by email</small>info@lagoonflight.com</span><svg class="reach-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="book-recap">
+            <h3 data-out="recap-title">What we receive</h3>
+            <pre class="book-recap-text" data-out="recap"></pre>
+          </div>
+          <button class="link-arrow book-edit" type="button" id="book-edit"><svg aria-hidden="true"><use href="#i-left"/></svg>Change something</button>
+        </div>
+      </div>
+
+      <aside class="book-aside" aria-labelledby="sum-title">
+        <div class="summary" aria-live="polite">
+          <h2 id="sum-title">Your request</h2>
+          <dl>
+            <div><dt>Date</dt><dd data-out="s-date">Not chosen yet</dd></div>
+            <div><dt>Passengers</dt><dd data-out="s-pax">1</dd></div>
+            <div data-out="s-shuttle-row" hidden><dt>Hotel shuttle</dt><dd>Requested · price to confirm</dd></div>
+          </dl>
+          <ul class="sum-flights" data-out="s-flights"></ul>
+          <div class="total"><span>Expected price</span><b data-out="total">€299</b></div>
+          <p class="sum-pay"><svg aria-hidden="true"><use href="#i-beach"/></svg>Pay on the beach, on the day. No deposit.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+<Fragment slot="scripts">
+<script is:inline src="/assets/js/phone.js" defer></script>
+<script is:inline src="/assets/js/book.js" defer></script>
+</Fragment>
+</Base>

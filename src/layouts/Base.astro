@@ -1,0 +1,45 @@
+---
+// Page shell shared by every page. Pages fill the slots:
+//   head      title, meta, canonical, og, preloads (before the stylesheet)
+//   head-end  JSON-LD and anything that should follow the stylesheet
+//   default   <main> and its content
+//   scripts   page scripts, loaded after the shared ones
+import HeadMeta from '../components/HeadMeta.astro';
+import HeadAssets from '../components/HeadAssets.astro';
+import Sprite from '../components/Sprite.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Assistant from '../components/Assistant.astro';
+import Scripts from '../components/Scripts.astro';
+
+interface Props {
+  /** Tour pages set this; tour cards use it to mark the current tour. */
+  tour?: string;
+  /** The booking assistant widget, on by default. */
+  assistant?: boolean;
+}
+const { tour, assistant = true } = Astro.props;
+// og:url for share previews; the 404 page has no address of its own.
+const pageUrl = Astro.url.pathname.startsWith('/404') ? null : new URL(Astro.url.pathname, Astro.site).href;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<HeadMeta />
+<slot name="head" />
+{pageUrl && <meta property="og:url" content={pageUrl}>}
+<meta name="twitter:card" content="summary_large_image">
+<HeadAssets />
+<slot name="head-end" />
+</head>
+<body data-tour={tour}>
+<a class="skip" href="#main">Skip to content</a>
+<Sprite />
+<Header />
+<slot />
+<Footer />
+{assistant && <Assistant />}
+<Scripts />
+<slot name="scripts" />
+</body>
+</html>

@@ -1,0 +1,6 @@
+---
+// The route map on the home and tour pages. Regenerate with `python3 tools/route-chart.py`
+// (run from site/), which rewrites tools/route-chart.svg.
+import chart from '../../tools/route-chart.svg?raw';
+---
+<Fragment set:html={chart.trimEnd()} />

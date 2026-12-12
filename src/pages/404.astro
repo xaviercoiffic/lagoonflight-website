@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+
+---
+<Base>
+<Fragment slot="head">
+<title>Page not found | LagoonFLIGHT</title>
+<meta name="description" content="This page doesn't exist. See our seaplane tours over the underwater waterfall at Le Morne, Mauritius, or send a booking request.">
+<meta name="robots" content="noindex">
+</Fragment>
+<main id="main">
+  <header class="page-head" style="padding-bottom:clamp(72px,10vw,140px)">
+    <div class="wrap">
+      <p class="eyebrow">Error 404</p>
+      <h1 class="h-page">This page <strong>isn't here.</strong></h1>
+      <p class="lede">The link may be old, or the page has moved. Our seaplanes are still flying from La Prairie beach: here's where to go next.</p>
+      <div class="help-links">
+        <a class="btn btn-fly" href="/seaplane-tours/">See the tours <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-line" href="/book/">Book a flight</a>
+        <a class="link-arrow" href="/">Back to the homepage <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </header>
+</main>
+</Base>

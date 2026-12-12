@@ -1,0 +1,282 @@
+---
+import Base from '../../layouts/Base.astro';
+import Stars from '../../components/Stars.astro';
+import TourCards from '../../components/TourCards.astro';
+---
+<Base assistant={false}>
+<Fragment slot="head">
+<title>Design kit | LagoonFLIGHT</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Internal design kit for the LagoonFLIGHT website: colours, type, components and patterns.">
+</Fragment>
+<Fragment slot="head-end">
+<style is:inline>
+  /* kit-only layout; every component below uses the live site.css */
+  .dk-nav { position: sticky; top: calc(var(--float, 14px) + var(--head-h, 76px) + 12px); align-self: start; }
+  .dk-nav ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; counter-reset: dk; }
+  .dk-nav a { display: grid; grid-template-columns: 28px 1fr; padding: 8px 0; text-decoration: none; color: var(--ink-soft); font-weight: 600; counter-increment: dk; }
+  .dk-nav a::before { content: counter(dk, decimal-leading-zero); color: var(--teal-head); font: 800 .8rem/1.6 var(--display); }
+  .dk-nav a:hover { color: var(--navy); }
+  .dk-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); }
+  .dk-sec { padding: 0 0 clamp(56px, 7vw, 96px); scroll-margin-top: 120px; }
+  .dk-sec + .dk-sec { border-top: 1px solid var(--line); padding-top: clamp(40px, 5vw, 64px); }
+  .dk-sec > h2 { font: 300 clamp(1.8rem, 3vw, 2.6rem)/1.05 var(--display); letter-spacing: -.02em; color: var(--navy); margin: 0 0 8px; }
+  .dk-sec > h2 strong { font-weight: 800; color: var(--teal-head); }
+  .dk-sec > p.dk-intro { color: var(--ink-soft); max-width: 62ch; margin: 0 0 32px; }
+  .dk-label { display: block; font: 700 .72rem/1 var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin: 32px 0 14px; }
+  .dk-label:first-of-type { margin-top: 0; }
+  .dk-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .dk-panel { padding: clamp(20px, 3vw, 36px); border-radius: 22px; background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+  .dk-panel.is-navy { background: var(--navy); box-shadow: none; color: #fff; }
+  .dk-panel.is-sand { background: var(--sand); box-shadow: none; }
+  .dk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 14px; }
+  .dk-sw { border-radius: 16px; overflow: hidden; background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+  .dk-sw i { display: block; height: 96px; }
+  .dk-sw div { padding: 12px 14px 14px; display: grid; gap: 2px; }
+  .dk-sw b { font: 800 1rem/1.2 var(--display); color: var(--navy); }
+  .dk-sw code, .dk-code { font: 600 .82rem/1.4 var(--body); color: var(--ink-soft); }
+  .dk-sw small { color: var(--ink-soft); font-size: .82rem; line-height: 1.4; }
+  .dk-type { display: grid; gap: 22px; }
+  .dk-type > div { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 20px; align-items: baseline; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+  .dk-type > div:last-child { border-bottom: 0; }
+  .dk-type .dk-code { display: grid; gap: 2px; }
+  .dk-type .dk-code b { color: var(--navy); font-family: var(--body); font-size: .9rem; }
+  .dk-icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 10px; }
+  .dk-icons div { display: grid; justify-items: center; gap: 10px; padding: 18px 8px 14px; border-radius: 16px; background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+  .dk-icons svg { width: 24px; height: 24px; color: var(--navy); }
+  .dk-icons code { font: 600 .72rem/1 var(--body); color: var(--ink-soft); }
+  .dk-form { max-width: 640px; display: grid; gap: 20px; }
+  .dk-cookie { position: static; max-width: 420px; transform: none; opacity: 1; visibility: visible; }
+  .dk-sw code, .dk-code { font-feature-settings: "calt" 0, "liga" 0; font-variant-ligatures: none; }
+  .dk-panel .ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin: 0; }
+  .dk-panel .duo-steps { margin: 0; }
+  #tours .tour-card-tag { white-space: normal; }
+  .dk-note { margin-top: 14px; font-size: .88rem; color: var(--ink-soft); }
+  @media (max-width: 960px) {
+    .dk-layout { grid-template-columns: minmax(0, 1fr); }
+    .dk-nav { position: static; }
+    .dk-nav ol { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+    .dk-type > div { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  }
+</style>
+</Fragment>
+<main id="main">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Internal · not indexed</p>
+      <h1 class="h-page">Design <strong>kit.</strong></h1>
+      <p class="lede">The live building blocks of lagoonflight.com. Everything on this page uses the site's own stylesheet, so it always matches production. The written rules are in DESIGN.md.</p>
+    </div>
+  </header>
+
+  <section class="band on-cream" style="padding-top:clamp(24px,3vw,48px)">
+    <div class="wrap dk-layout">
+      <nav class="dk-nav" aria-label="Kit sections">
+        <ol>
+          <li><a href="#colours">Colours</a></li>
+          <li><a href="#type">Typography</a></li>
+          <li><a href="#buttons">Buttons and links</a></li>
+          <li><a href="#forms">Forms</a></li>
+          <li><a href="#feedback">Feedback</a></li>
+          <li><a href="#data">Facts and lists</a></li>
+          <li><a href="#tours">Tour cards</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#cookie">Cookie banner</a></li>
+          <li><a href="#icons">Icons</a></li>
+        </ol>
+      </nav>
+
+      <div>
+        <!-- Colours -->
+        <section class="dk-sec" id="colours" aria-labelledby="dk-colours">
+          <h2 id="dk-colours">Colours: <strong>lagoon and beach sign.</strong></h2>
+          <p class="dk-intro">Navy carries the brand, yellow is reserved for the one action that matters on a screen, teal marks emphasis in headings. Cream and sand are the page backgrounds.</p>
+          <span class="dk-label">Brand</span>
+          <div class="dk-grid">
+            <div class="dk-sw"><i style="background:var(--navy)"></i><div><b>Navy</b><code>--navy #003651</code><small>Text on light, dark bands, header ink</small></div></div>
+            <div class="dk-sw"><i style="background:var(--navy-deep)"></i><div><b>Navy deep</b><code>--navy-deep #00253a</code><small>Footer, text on yellow</small></div></div>
+            <div class="dk-sw"><i style="background:var(--yellow)"></i><div><b>Yellow</b><code>--yellow #ffd800</code><small>Primary buttons only</small></div></div>
+            <div class="dk-sw"><i style="background:var(--teal)"></i><div><b>Teal</b><code>--teal #00a49b</code><small>Logo turquoise</small></div></div>
+            <div class="dk-sw"><i style="background:var(--teal-bright)"></i><div><b>Teal bright</b><code>--teal-bright #00ccbc</code><small>Accents on navy</small></div></div>
+            <div class="dk-sw"><i style="background:var(--teal-head)"></i><div><b>Teal heading</b><code>--teal-head #009a91</code><small>Bold words in headings on light</small></div></div>
+            <div class="dk-sw"><i style="background:var(--teal-ink)"></i><div><b>Teal ink</b><code>--teal-ink #01615d</code><small>Links and small teal text</small></div></div>
+            <div class="dk-sw"><i style="background:var(--teal-mist)"></i><div><b>Teal mist</b><code>--teal-mist #c6fff6</code><small>Soft highlight</small></div></div>
+          </div>
+          <span class="dk-label">Neutrals</span>
+          <div class="dk-grid">
+            <div class="dk-sw"><i style="background:var(--cream)"></i><div><b>Cream</b><code>--cream #fcfaf6</code><small>Main page background</small></div></div>
+            <div class="dk-sw"><i style="background:var(--sand)"></i><div><b>Sand</b><code>--sand #f5f2ec</code><small>Alternate bands</small></div></div>
+            <div class="dk-sw"><i style="background:var(--line)"></i><div><b>Line</b><code>--line #e6e1d8</code><small>Borders and dividers</small></div></div>
+            <div class="dk-sw"><i style="background:var(--ink)"></i><div><b>Ink</b><code>--ink #0b1f2a</code><small>Body text</small></div></div>
+            <div class="dk-sw"><i style="background:var(--ink-soft)"></i><div><b>Ink soft</b><code>--ink-soft #40555f</code><small>Secondary text</small></div></div>
+            <div class="dk-sw"><i style="background:var(--on-navy-soft)"></i><div><b>On navy soft</b><code>--on-navy-soft #a9c3cf</code><small>Secondary text on navy</small></div></div>
+          </div>
+        </section>
+
+        <!-- Type -->
+        <section class="dk-sec" id="type" aria-labelledby="dk-type">
+          <h2 id="dk-type">Typography: <strong>Urbanist and Manrope.</strong></h2>
+          <p class="dk-intro">Headings pair a light Urbanist lead-in with an extra-bold teal phrase. Body copy is Manrope. One idea per heading, no full stops except for short statements.</p>
+          <div class="dk-type">
+            <div><span class="dk-code"><b>Page title</b>.h-page</span><p class="h-page" style="margin:0">Talk to <strong>the team.</strong></p></div>
+            <div><span class="dk-code"><b>Section title</b>.h-section</span><p class="h-section" style="margin:0">Safety starts <strong>on the beach.</strong></p></div>
+            <div><span class="dk-code"><b>Sub title</b>.h-sub</span><p class="h-sub" style="margin:0">How it works</p></div>
+            <div><span class="dk-code"><b>Eyebrow</b>.eyebrow</span><p class="eyebrow" style="margin:0">Seaplane tours · Le Morne</p></div>
+            <div><span class="dk-code"><b>Lede</b>.lede</span><p class="lede" style="margin:0">Take off from the lagoon at La Prairie, Le Morne, in a two&#8209;seat seaplane.</p></div>
+            <div><span class="dk-code"><b>Body</b>Manrope 500 · 1.06rem</span><p style="margin:0;max-width:62ch">Every passenger gets a safety briefing and a life jacket before boarding. Any pilot can wait, delay or cancel a flight when conditions aren't right.</p></div>
+          </div>
+        </section>
+
+        <!-- Buttons -->
+        <section class="dk-sec" id="buttons" aria-labelledby="dk-buttons">
+          <h2 id="dk-buttons">Buttons <strong>and links.</strong></h2>
+          <p class="dk-intro">One yellow button per view. Secondary actions are outlined buttons or arrow links. On phones, buttons in a CTA group go full width and the secondary link centres under them.</p>
+          <span class="dk-label">On light</span>
+          <div class="dk-panel">
+            <div class="dk-row">
+              <a class="btn btn-fly" href="#buttons">Book this flight <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn-line" href="#buttons" style="color:var(--navy)">See the route</a>
+              <a class="btn btn-fly btn-sm" href="#buttons">Small button</a>
+              <a class="link-arrow" href="#buttons">All questions <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+          <span class="dk-label">On navy</span>
+          <div class="dk-panel is-navy">
+            <div class="ctas">
+              <a class="btn btn-fly" href="#buttons">Book a Duo flight <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn-line" href="#buttons">See the route</a>
+              <a class="link-arrow" href="#buttons" style="color:var(--cream)">How Duo works <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+          <span class="dk-label">Contact rows</span>
+          <div class="reach-list" style="max-width:520px">
+            <a class="reach reach-wa" href="#buttons"><svg aria-hidden="true"><use href="#i-chat"/></svg><span><small>WhatsApp, any time</small>+230 5975 2424</span><svg class="reach-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="reach" href="#buttons"><svg aria-hidden="true"><use href="#i-mail"/></svg><span><small>Email</small>info@lagoonflight.com</span><svg class="reach-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </section>
+
+        <!-- Forms -->
+        <section class="dk-sec" id="forms" aria-labelledby="dk-forms">
+          <h2 id="dk-forms">Forms: <strong>calm and forgiving.</strong></h2>
+          <p class="dk-intro">Labels above fields, optional fields marked, errors only after the first submit, in red under the field. The phone field carries the country picker (phone.js); type a country to find its code.</p>
+          <div class="dk-panel is-sand">
+            <form class="dk-form" onsubmit="return false" novalidate>
+              <div class="form-row">
+                <div class="field"><label for="dk-name">Full name</label><input class="input" id="dk-name" placeholder="Placeholder text"></div>
+                <div class="field is-invalid"><label for="dk-email">Email (error state)</label><input class="input" id="dk-email" value="name@" aria-describedby="dk-email-err"><p class="err" id="dk-email-err">Enter an email address like name@example.com.</p></div>
+              </div>
+              <div class="form-row">
+                <div class="field"><label for="dk-wa">WhatsApp number</label><input class="input" id="dk-wa" type="tel" inputmode="tel" data-intl placeholder="Your number"><p class="hint">Tap the flag to change country.</p></div>
+                <div class="field"><label for="dk-sel">Select</label><select class="select" id="dk-sel"><option>A question about a flight</option><option>Something else</option></select></div>
+              </div>
+              <div class="field">
+                <span class="label" id="dk-seg-l">Segmented choice</span>
+                <div class="seg" role="radiogroup" aria-labelledby="dk-seg-l">
+                  <input type="radio" name="dk-type" id="dk-single" checked><label for="dk-single"><b>Single</b><small>one seaplane</small></label>
+                  <input type="radio" name="dk-type" id="dk-duo"><label for="dk-duo"><b>Duo</b><small>two, in formation</small></label>
+                </div>
+              </div>
+              <div class="field"><label for="dk-msg">Message <span class="opt">(optional)</span></label><textarea class="textarea" id="dk-msg" rows="3"></textarea></div>
+              <label class="check"><input type="checkbox"><span>I agree that LagoonFLIGHT uses these details to reply to me, as described in the <a href="/privacy/">privacy policy</a>.</span></label>
+            </form>
+          </div>
+        </section>
+
+        <!-- Feedback -->
+        <section class="dk-sec" id="feedback" aria-labelledby="dk-feedback">
+          <h2 id="dk-feedback">Feedback <strong>and notices.</strong></h2>
+          <p class="dk-intro">A plain notice confirms something; the warm notice flags something to act on. Keep each to two short sentences.</p>
+          <div style="display:grid;gap:14px;max-width:640px">
+            <div class="notice"><svg aria-hidden="true"><use href="#i-mail"/></svg><div><strong>Message sent.</strong> We'll reply by email, or by WhatsApp if you left a number.</div></div>
+            <div class="notice is-warm"><svg aria-hidden="true"><use href="#i-clock"/></svg><div><strong>This day is fully booked.</strong> Join the waiting list and we'll contact you if a place opens up.</div></div>
+          </div>
+        </section>
+
+        <!-- Data -->
+        <section class="dk-sec" id="data" aria-labelledby="dk-data">
+          <h2 id="dk-data">Facts <strong>and lists.</strong></h2>
+          <p class="dk-intro">Facts sit under a tour hero; numbered steps explain a process; route stops show a flight path, with the base and the waterfall highlighted.</p>
+          <span class="dk-label">Facts</span>
+          <dl class="facts">
+            <div><dt>Flight time</dt><dd>15 min<small>La Prairie and back</small></dd></div>
+            <div><dt>Single</dt><dd>from €159<small>per passenger</small></dd></div>
+            <div><dt>Duo</dt><dd>from €368<small>for two · two seaplanes</small></dd></div>
+            <div><dt>Payment</dt><dd>On the beach<small>after landing</small></dd></div>
+          </dl>
+          <span class="dk-label">Numbered steps</span>
+          <ol class="steps">
+            <li><h3>Choose a date</h3><p>Send a booking request for the day you'd like to fly.</p></li>
+            <li><h3>Fly</h3><p>Meet us on La Prairie beach, Le Morne.</p></li>
+            <li><h3>Pay on the beach</h3><p>Once you've landed, with no deposit.</p></li>
+          </ol>
+          <span class="dk-label">Route stops</span>
+          <ol class="route-stops" aria-label="Route"><li class="is-base">La Prairie</li><li class="is-key">The underwater waterfall</li><li>Îlot Fourneau</li><li>Le Morne Village</li><li class="is-base">La Prairie</li></ol>
+          <span class="dk-label">Paired steps (on navy)</span>
+          <div class="dk-panel is-navy">
+            <ol class="duo-steps">
+              <li><b>Single</b><span>One passenger at a time. If you're two, you fly one after the other.</span></li>
+              <li><b>Duo</b><span>Two seaplanes take off together and fly the same route in formation.</span></li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- Tours -->
+        <section class="dk-sec" id="tours" aria-labelledby="dk-tours">
+          <h2 id="dk-tours">Tour <strong>cards.</strong></h2>
+          <p class="dk-intro">The shared tour-cards partial. On a tour page, the current tour gets a yellow ring and the "You're viewing this flight" tag.</p>
+          <TourCards />
+        </section>
+
+        <!-- Reviews -->
+        <section class="dk-sec" id="reviews" aria-labelledby="dk-reviews">
+          <h2 id="dk-reviews">Reviews.</h2>
+          <p class="dk-intro">Real passenger reviews only, from Google and Tripadvisor, each with five stars and the flight taken.</p>
+          <div class="quotes" style="overflow:visible">
+            <figure style="max-width:420px"><Stars /><blockquote>We had a 15-minute duo flight over Mauritius, so each of us sat in a plane with a pilot. The pilots explain everything in detail about safety, and from above they explain what you can see and where.</blockquote><figcaption><b>Nadja</b><span class="tag">15 min · Duo</span></figcaption></figure>
+          </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="dk-sec" id="faq" aria-labelledby="dk-faq">
+          <h2 id="dk-faq">FAQ <strong>accordion.</strong></h2>
+          <p class="dk-intro">Native details/summary. The first answer on a page can start open.</p>
+          <div class="faq-list" style="max-width:760px">
+            <details open><summary>How do I pay?<svg aria-hidden="true"><use href="#i-chevron"/></svg></summary><div class="faq-a"><p><strong>On the beach, on the day of your flight</strong>, with no deposit.</p></div></details>
+            <details><summary>Can children fly?<svg aria-hidden="true"><use href="#i-chevron"/></svg></summary><div class="faq-a"><p>Yes, from 1 metre tall. They fly alone with the pilot.</p></div></details>
+          </div>
+        </section>
+
+        <!-- Cookie -->
+        <section class="dk-sec" id="cookie" aria-labelledby="dk-cookie">
+          <h2 id="dk-cookie">Cookie <strong>banner.</strong></h2>
+          <p class="dk-intro">Bottom left on desktop, full width on phones. Two equal choices; the choice can be changed from the footer ("Cookie settings").</p>
+          <div class="dk-panel is-sand">
+            <button class="btn btn-fly btn-sm" type="button" data-cookie-open>Open the live banner</button>
+            <p class="dk-note">Opens the real banner used across the site.</p>
+          </div>
+        </section>
+
+        <!-- Icons -->
+        <section class="dk-sec" id="icons" aria-labelledby="dk-icons">
+          <h2 id="dk-icons">Icons.</h2>
+          <p class="dk-intro">One inline sprite, 24px grid, 2px rounded strokes; brand logos are filled. Use with &lt;svg&gt;&lt;use href="#id"/&gt;&lt;/svg&gt;.</p>
+          <div class="dk-icons" id="dk-icon-grid"></div>
+        </section>
+      </div>
+    </div>
+  </section>
+</main>
+<Fragment slot="scripts">
+<script is:inline src="/assets/js/phone.js" defer></script>
+<script is:inline>
+  // list every icon in the sprite
+  document.addEventListener('DOMContentLoaded', () => {
+    const grid = document.getElementById('dk-icon-grid');
+    document.querySelectorAll('svg symbol[id^="i-"]').forEach(s => {
+      grid.insertAdjacentHTML('beforeend', `<div><svg aria-hidden="true"><use href="#${s.id}"/></svg><code>${s.id}</code></div>`);
+    });
+  });
+</script>
+</Fragment>
+</Base>

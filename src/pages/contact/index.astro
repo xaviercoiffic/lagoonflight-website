@@ -1,0 +1,141 @@
+---
+import Base from '../../layouts/Base.astro';
+
+---
+<Base>
+<Fragment slot="head">
+<title>Contact LagoonFLIGHT | Seaplane Tours in Mauritius</title>
+<meta name="description" content="Get in touch with LagoonFLIGHT about a seaplane tour in Mauritius: WhatsApp, phone, email and how to find us on La Prairie beach, Le Morne.">
+<link rel="canonical" href="https://lagoonflight.com/contact/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact LagoonFLIGHT | Seaplane tours from Le Morne">
+<meta property="og:description" content="WhatsApp, phone, email and directions to La Prairie beach, Le Morne.">
+<meta property="og:image" content="https://lagoonflight.com/assets/img/photo/la-prairie-beach-1200.jpg">
+</Fragment>
+<Fragment slot="head-end">
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"LagoonFLIGHT","legalName":"Born To Fly Ltd","url":"https://lagoonflight.com/","image":"https://lagoonflight.com/assets/img/photo/la-prairie-beach-1200.jpg","telephone":"+230 5975 2424","email":"info@lagoonflight.com","address":{"@type":"PostalAddress","streetAddress":"Coastal Road, La Prairie","addressLocality":"Le Morne","addressCountry":"MU"},"hasMap":"https://maps.app.goo.gl/nKnNvzCd6FNRGNmR8"}
+</script>
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lagoonflight.com/"},{"@type":"ListItem","position":2,"name":"Contact"}]}
+</script>
+</Fragment>
+<main id="main">
+  <header class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span aria-current="page">Contact</span></li></ol></nav>
+      <h1 class="h-page">Talk to <strong>the team.</strong></h1>
+      <p class="lede">Questions about our tours, a date or anything else: message us on WhatsApp, call or send an email.</p>
+    </div>
+  </header>
+
+  <section class="band on-cream" aria-labelledby="reach-title" style="padding-top:clamp(24px,3vw,48px)">
+    <div class="wrap cols">
+      <div>
+        <h2 class="h-section" id="reach-title">WhatsApp is <strong>the quickest.</strong></h2>
+        <p class="lede">Our text desk is always open. Message us any time and we'll reply as quickly as we can.</p>
+      </div>
+      <div class="reach-list">
+        <a class="reach reach-wa" href="https://wa.me/23059752424"><svg aria-hidden="true"><use href="#i-chat"/></svg><span><small>WhatsApp, any time</small>+230 5975 2424</span><svg class="reach-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="reach" href="tel:+23059752424"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><small>Phone, 9am–4pm (GMT+4)</small>+230 5975 2424</span><svg class="reach-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="reach" href="mailto:info@lagoonflight.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><span><small>Email</small>info@lagoonflight.com</span><svg class="reach-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="reach" href="https://maps.app.goo.gl/nKnNvzCd6FNRGNmR8"><svg aria-hidden="true"><use href="#i-pin"/></svg><span><small>Google Maps</small>La Prairie beach, Le Morne</span><svg class="reach-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+
+    <div class="wrap" style="margin-top:clamp(64px,8vw,112px)">
+      <h2 class="vh" id="hours-title">Opening hours</h2>
+      <dl class="facts" aria-labelledby="hours-title">
+        <div><dt>Phone</dt><dd>9am–4pm<small>Mauritius time (GMT+4)</small></dd></div>
+        <div><dt>WhatsApp</dt><dd>Any time<small>we reply as quickly as we can</small></dd></div>
+        <div><dt>Sundays</dt><dd>Closed<small>WhatsApp any time</small></dd></div>
+        <div><dt>Payment</dt><dd>On the beach<small>no deposit</small></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band on-sand" aria-labelledby="write-title">
+    <div class="wrap cols">
+      <div>
+        <h2 class="h-section" id="write-title">Or write <strong>to us.</strong></h2>
+        <p class="lede">For questions, an existing booking, or hotels and partners. We reply by email, or by WhatsApp if you leave a number.</p>
+        <p class="body" style="margin-top:18px;color:var(--ink-soft);max-width:46ch">To book a flight, use the <a href="/book/">booking page</a>: it sends us everything we need to confirm your time.</p>
+      </div>
+      <div>
+        <form class="form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="field"><label for="cf-name">Your name</label><input class="input" id="cf-name" name="name" autocomplete="name" required><p class="err" id="cf-name-err">Please tell us your name.</p></div>
+            <div class="field"><label for="cf-email">Email</label><input class="input" id="cf-email" name="email" type="email" autocomplete="email" required><p class="err" id="cf-email-err">Please enter a valid email address.</p></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="cf-wa">WhatsApp <span class="opt">(optional)</span></label><input class="input" id="cf-wa" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" data-intl placeholder="Your number"><p class="hint">Pick your country, then your number.</p></div>
+            <div class="field"><label for="cf-topic">Subject</label>
+              <select class="select" id="cf-topic" name="topic">
+                <option>A question about a flight</option>
+                <option>An existing booking</option>
+                <option>Hotels and partners</option>
+                <option>Something else</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label for="cf-msg">Message</label><textarea class="textarea" id="cf-msg" name="message" rows="6" required></textarea><p class="err" id="cf-msg-err">Please write your message.</p></div>
+          <label class="check"><input type="checkbox" id="cf-consent" name="consent" required><span>I agree that LagoonFLIGHT uses these details to reply to me, as described in the <a href="/privacy/">privacy policy</a>.<small class="err" id="cf-consent-err" style="display:none">Please tick this box so we can reply.</small></span></label>
+          <div class="cf-turnstile" id="cf-turnstile" hidden></div>
+          <div class="cf-actions" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+            <button class="btn btn-fly" type="submit">Send message <svg aria-hidden="true"><use href="#i-send"/></svg></button>
+            <p class="cf-status" role="status" aria-live="polite" style="margin:0;font-size:.95rem;color:var(--ink-soft)"></p>
+          </div>
+        </form>
+        <div class="notice" id="cf-done" hidden tabindex="-1">
+          <svg aria-hidden="true"><use href="#i-mail"/></svg>
+          <div><strong data-done-title>Message sent.</strong> <span data-done-text>We'll reply by email, or by WhatsApp if you left a number.</span>
+            <p class="cf-fallback" hidden style="margin-top:12px;display:flex;flex-wrap:wrap;gap:12px">
+              <a class="btn btn-fly btn-sm" data-mail href="mailto:info@lagoonflight.com">Open in my email app</a>
+              <a class="btn btn-line btn-sm" data-wa href="https://wa.me/23059752424">Send by WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-navy split" aria-labelledby="find-title">
+    <figure class="split-photo">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/la-prairie-beach-640.webp 640w, /assets/img/photo/la-prairie-beach-1200.webp 1200w, /assets/img/photo/la-prairie-beach-2000.webp 1620w" sizes="(max-width: 960px) 100vw, 50vw">
+        <img src="/assets/img/photo/la-prairie-beach-1200.jpg" width="1620" height="1080" alt="A LagoonFLIGHT seaplane waits in the shallow lagoon off La Prairie beach, with Le Morne mountain behind." loading="lazy">
+      </picture>
+    </figure>
+    <div class="split-copy">
+      <h2 class="h-section" id="find-title" style="margin-bottom:26px">Meet us on <strong>La&nbsp;Prairie beach.</strong></h2>
+      <p class="lede">We fly from La Prairie beach at Le Morne, in the south-west of Mauritius, on the coastal road. You step into the lagoon and board from the water.</p>
+      <ul class="duo-steps">
+        <li><b>Address</b><span>Born To Fly Club, Coastal Road, La Prairie, Le Morne, Mauritius.</span></li>
+        <li><b>Shuttle</b><span>A shuttle may be available, subject to availability. Ask for it in your booking request.</span></li>
+      </ul>
+      <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+        <a class="btn btn-fly" href="https://maps.app.goo.gl/nKnNvzCd6FNRGNmR8"><svg aria-hidden="true"><use href="#i-pin"/></svg> Open in Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-sand" aria-labelledby="book-title">
+    <div class="wrap cols">
+      <div>
+        <h2 class="h-section" id="book-title">Ready to <strong>book?</strong></h2>
+      </div>
+      <div>
+        <p class="lede">Bookings go through our booking page. Choose your tour, Single or Duo, and the date you'd like to fly.</p>
+        <div class="help-links">
+          <a class="btn btn-fly" href="/book/">Send a booking request <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="link-arrow" href="/faq/">Read the FAQ <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<Fragment slot="scripts">
+<script is:inline src="/assets/js/phone.js" defer></script>
+<script is:inline src="/assets/js/contact.js" defer></script>
+</Fragment>
+</Base>

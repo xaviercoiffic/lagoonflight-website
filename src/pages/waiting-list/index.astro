@@ -1,0 +1,148 @@
+---
+import Base from '../../layouts/Base.astro';
+
+---
+<Base>
+<Fragment slot="head">
+<title>Join the waiting list | LagoonFLIGHT seaplane tours</title>
+<meta name="description" content="Your day is fully booked? Join the LagoonFLIGHT waiting list for your seaplane tour and we'll message you if a place opens up.">
+<link rel="canonical" href="https://lagoonflight.com/waiting-list/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Join the waiting list | LagoonFLIGHT">
+<meta property="og:description" content="Fully booked day? We'll message you if a place opens up on your seaplane tour.">
+<meta property="og:image" content="https://lagoonflight.com/assets/img/photo/window-le-morne-waterfall-1200.jpg">
+</Fragment>
+<Fragment slot="head-end">
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lagoonflight.com/"},{"@type":"ListItem","position":2,"name":"Waiting list"}]}
+</script>
+</Fragment>
+<main id="main">
+  <header class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span aria-current="page">Waiting list</span></li></ol></nav>
+      <h1 class="h-page">Join the <strong>waiting list.</strong></h1>
+      <p class="lede">Your day is fully booked? Join the list for your tour. If a place opens up, we message you first.</p>
+    </div>
+  </header>
+
+  <section class="band on-cream" aria-label="Waiting list form" style="padding-top:clamp(24px,3vw,48px)">
+    <div class="wrap cols wl-cols">
+      <aside class="wl-how">
+        <h2 class="h-sub">How it works</h2>
+        <ol class="wl-steps">
+          <li><b>Tell us your flight and date</b><span>Add other days if you can fly then too.</span></li>
+          <li><b>We watch the schedule</b><span>Cancellations and weather changes free up places.</span></li>
+          <li><b>We message you</b><span>By WhatsApp or email. You reply to take the place.</span></li>
+        </ol>
+        <p class="wl-aside-note">Joining is free and doesn't commit you to anything.</p>
+      </aside>
+
+      <div>
+        <form class="form" id="wl-form" novalidate>
+          <fieldset class="fieldset">
+            <legend>Your flight</legend>
+            <div class="field" id="field-tour">
+              <span class="label" id="wl-tour-label">Tour</span>
+              <div class="seg seg--wl" role="radiogroup" aria-labelledby="wl-tour-label">
+                <input type="radio" name="tour" id="wl-t-experience" value="experience" checked><label for="wl-t-experience"><b>Experience</b><small>15 min</small></label>
+                <input type="radio" name="tour" id="wl-t-discovery" value="discovery"><label for="wl-t-discovery"><b>Discovery</b><small>25 min</small></label>
+                <input type="radio" name="tour" id="wl-t-privilege" value="privilege"><label for="wl-t-privilege"><b>Privilege</b><small>40 min</small></label>
+                <input type="radio" name="tour" id="wl-t-excellence" value="excellence"><label for="wl-t-excellence"><b>Excellence</b><small>80 min</small></label>
+                <input type="radio" name="tour" id="wl-t-sunset" value="sunset"><label for="wl-t-sunset"><b>Sunset</b><small>30 min</small></label>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <span class="label" id="wl-type-label">Single or Duo</span>
+                <div class="seg" role="radiogroup" aria-labelledby="wl-type-label">
+                  <input type="radio" name="type" id="wl-single" value="single" checked><label for="wl-single"><b>Single</b><small>one seaplane</small></label>
+                  <input type="radio" name="type" id="wl-duo" value="duo"><label for="wl-duo"><b>Duo</b><small>two, in formation</small></label>
+                </div>
+              </div>
+              <div class="field" id="field-pax">
+                <label for="wl-pax">Passengers</label>
+                <select class="select" id="wl-pax" name="passengers">
+                  <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+                </select>
+              </div>
+            </div>
+            <p class="wl-flights-note" id="wl-from-book" hidden></p>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>Your dates</legend>
+            <div class="form-row">
+              <div class="field" id="field-date">
+                <label for="wl-date">Preferred date</label>
+                <input class="input" id="wl-date" name="date" type="date" required aria-describedby="wl-date-err">
+                <p class="err" id="wl-date-err">Choose a date from tomorrow onwards.</p>
+              </div>
+              <div class="field">
+                <label for="wl-other">Other days that work <span class="opt">(optional)</span></label>
+                <input class="input" id="wl-other" name="other_dates" placeholder="e.g. any day from 14 to 18 March">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>Your contact details</legend>
+            <div class="form-row">
+              <div class="field" id="field-name">
+                <label for="wl-name">Full name</label>
+                <input class="input" id="wl-name" name="name" autocomplete="name" required aria-describedby="wl-name-err">
+                <p class="err" id="wl-name-err">Enter your full name.</p>
+              </div>
+              <div class="field" id="field-email">
+                <label for="wl-email">Email</label>
+                <input class="input" id="wl-email" name="email" type="email" autocomplete="email" required aria-describedby="wl-email-err">
+                <p class="err" id="wl-email-err">Enter an email address like name@example.com.</p>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field" id="field-wa">
+                <label for="wl-wa">WhatsApp number</label>
+                <input class="input" id="wl-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" data-intl placeholder="Your number" required aria-describedby="wl-wa-hint wl-wa-err">
+                <p class="hint" id="wl-wa-hint">The quickest way to reach you when a place opens.</p>
+                <p class="err" id="wl-wa-err">Enter your WhatsApp number.</p>
+              </div>
+              <div class="field">
+                <label for="wl-hotel">Staying at <span class="opt">(optional)</span></label>
+                <input class="input" id="wl-hotel" name="hotel" placeholder="Hotel or area">
+              </div>
+            </div>
+            <div class="field">
+              <label for="wl-note">Anything else <span class="opt">(optional)</span></label>
+              <textarea class="textarea" id="wl-note" name="note" rows="3"></textarea>
+            </div>
+          </fieldset>
+
+          <div class="field consent" id="field-consent">
+            <label class="check"><input type="checkbox" id="wl-consent" name="consent" required><span>I agree that LagoonFLIGHT uses these details to contact me about this request, as described in the <a href="/privacy/">privacy policy</a>.<small class="err">Tick this box so we can contact you.</small></span></label>
+          </div>
+
+          <div class="wl-actions">
+            <button class="btn btn-fly" type="submit" id="wl-send">Join the waiting list <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </form>
+
+        <div class="notice wl-done" id="wl-done" hidden tabindex="-1">
+          <svg aria-hidden="true"><use href="#i-clock"/></svg>
+          <div>
+            <h2 class="h-sub" data-wl="title">You're on the list.</h2>
+            <p data-wl="text"></p>
+            <p class="wl-fallback" hidden>
+              <a class="btn btn-fly btn-sm" data-wl-wa href="https://wa.me/23059752424">Send by WhatsApp</a>
+              <a class="btn btn-line btn-sm" data-wl-mail href="mailto:info@lagoonflight.com">Send by email</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<Fragment slot="scripts">
+<script is:inline src="/assets/js/phone.js" defer></script>
+<script is:inline src="/assets/js/waitlist.js" defer></script>
+</Fragment>
+</Base>

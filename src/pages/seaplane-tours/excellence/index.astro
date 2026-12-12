@@ -1,0 +1,148 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Close from '../../../components/Close.astro';
+import RouteChart from '../../../components/RouteChart.astro';
+import Stars from '../../../components/Stars.astro';
+import TourCards from '../../../components/TourCards.astro';
+---
+<Base tour="excellence">
+<Fragment slot="head">
+<title>Excellence: 80-min seaplane tour to Blue Bay | LagoonFLIGHT</title>
+<meta name="description" content="Fly over Mauritius for 80 minutes: the underwater waterfall, the south and south-east coast and Blue Bay Marine Park. Single from €520, Duo from €1,090 for two.">
+<link rel="canonical" href="https://lagoonflight.com/seaplane-tours/excellence/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Excellence: 80 minutes over the south and south-east coast | LagoonFLIGHT">
+<meta property="og:description" content="An 80-minute seaplane flight over the underwater waterfall, the south and south-east coast of Mauritius and the lagoon of Blue Bay Marine Park.">
+<meta property="og:image" content="https://lagoonflight.com/assets/img/photo/le-morne-lagoon-wide-1200.jpg">
+<link rel="preload" as="image" href="/assets/img/photo/le-morne-lagoon-wide-2000.webp" imagesrcset="/assets/img/photo/le-morne-lagoon-wide-640.webp 640w, /assets/img/photo/le-morne-lagoon-wide-1200.webp 1200w, /assets/img/photo/le-morne-lagoon-wide-2000.webp 2000w" imagesizes="100vw">
+</Fragment>
+<Fragment slot="head-end">
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Excellence seaplane tour (80 minutes)","description":"An 80-minute seaplane flight from La Prairie, Le Morne, over the underwater waterfall, the south and south-east coast of Mauritius and Blue Bay Marine Park.","brand":{"@type":"Brand","name":"LagoonFLIGHT"},"image":"https://lagoonflight.com/assets/img/photo/le-morne-lagoon-wide-1200.jpg","offers":[{"@type":"Offer","name":"Single","price":"520","priceCurrency":"EUR","url":"https://lagoonflight.com/book/?tour=excellence&type=single"},{"@type":"Offer","name":"Duo (two seaplanes)","price":"1090","priceCurrency":"EUR","url":"https://lagoonflight.com/book/?tour=excellence&type=duo"}]}
+</script>
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lagoonflight.com/"},{"@type":"ListItem","position":2,"name":"Seaplane tours","item":"https://lagoonflight.com/seaplane-tours/"},{"@type":"ListItem","position":3,"name":"Excellence"}]}
+</script>
+</Fragment>
+<main id="main">
+  <section class="window window--page" aria-labelledby="page-title">
+    <div class="window-view" id="view">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/le-morne-lagoon-wide-640.webp 640w, /assets/img/photo/le-morne-lagoon-wide-1200.webp 1200w, /assets/img/photo/le-morne-lagoon-wide-2000.webp 2000w" sizes="100vw">
+        <img src="/assets/img/photo/le-morne-lagoon-wide-1200.jpg" width="2000" height="1334" alt="A wide view of Le Morne Brabant, its lagoon and the reef from the air, with the open ocean beyond." fetchpriority="high">
+      </picture>
+      <div class="hero-copy">
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seaplane-tours/">Seaplane tours</a></li><li><span aria-current="page">Excellence</span></li></ol></nav>
+        <p class="hero-kicker">80 minutes · Single &amp; Duo</p>
+        <h1 id="page-title"><strong>Excellence</strong> <span>the south and south-east coast</span></h1>
+        <p class="hero-desc">Our longest flight. Follow the south coast and the south-east coast, fly over the lagoon of Blue Bay Marine Park and see the jewels of the island.</p>
+        <div class="ctas">
+          <a class="btn btn-fly" href="/book/?tour=excellence&amp;type=single">Book Excellence <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-line" href="#route">See the route</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-cream" aria-labelledby="about-title">
+    <div class="wrap">
+      <dl class="facts">
+        <div><dt>Flight time</dt><dd>80 min<small>La Prairie and back</small></dd></div>
+        <div><dt>Single</dt><dd>from €520<small>per passenger</small></dd></div>
+        <div><dt>Duo</dt><dd>from €1,090<small>for two · two seaplanes</small></dd></div>
+        <div><dt>Payment</dt><dd>On the beach<small>after landing</small></dd></div>
+      </dl>
+
+      <div class="cols" style="margin-top:clamp(64px,8vw,120px)" id="route">
+        <div>
+          <h2 class="h-section" id="about-title">Our longest flight, <strong>on to Blue Bay.</strong></h2>
+          <p class="lede">Eighty minutes in the air. Follow the south coastal regions and the south-east coast, fly over the lagoon of Blue Bay Marine Park and explore the jewels of the island.</p>
+          <p class="body" style="margin-top:18px;color:var(--ink-soft);max-width:46ch">All our flights include the famous underwater waterfall illusion of Le Morne. The route depends on the wind on the day.</p>
+        </div>
+        <div class="chart" id="chart">
+          <div class="chart-frame" role="img" aria-label="Map of the Excellence route: La Prairie, The underwater waterfall, Îlot Fourneau, Le Morne Village, Maconde, Bel Ombre, Rivière des Galets, Souillac, Gris Gris, Île des Deux Cocos, Blue Bay Marine Park, Grand Port, Île au Phare, Île aux Cerfs and back to La Prairie.">
+<RouteChart />
+          </div>
+          <div class="chart-meta">
+            <div>
+              <h3 data-out="title">Excellence <span>· 80 min</span></h3>
+              <ol class="route-stops" data-out="waypoints" aria-label="Route"><li class="is-base">La Prairie</li><li class="is-key">The underwater waterfall</li><li>Îlot Fourneau</li><li>Le Morne Village</li><li>Maconde</li><li>Bel Ombre</li><li>Rivière des Galets</li><li>Souillac</li><li>Gris Gris</li><li>Île des Deux Cocos</li><li>Blue Bay Marine Park</li><li>Grand Port</li><li>Île au Phare</li><li>Île aux Cerfs</li><li class="is-base">La Prairie</li></ol>
+            </div>
+          </div>
+          <p class="chart-hint">Swipe the map to follow the route</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-navy split" aria-labelledby="mode-title">
+    <figure class="split-photo duo-photo">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/duo-le-morne-cliff-640.webp 640w, /assets/img/photo/duo-le-morne-cliff-1200.webp 1200w, /assets/img/photo/duo-le-morne-cliff-2000.webp 2000w" sizes="(max-width: 960px) 100vw, 50vw">
+        <img src="/assets/img/photo/duo-le-morne-cliff-1200.jpg" width="2000" height="1334" alt="Two LagoonFLIGHT seaplanes flying side by side past the cliffs of Le Morne Brabant." loading="lazy">
+      </picture>
+    </figure>
+    <div class="split-copy">
+      <h2 class="h-section" id="mode-title">Fly alone, <strong>or side by side.</strong></h2>
+      <p class="lede">Each seaplane carries the pilot and one passenger. Choose how you fly when you book.</p>
+      <ul class="duo-steps">
+        <li><b>Single · €520</b><span>One passenger with the pilot. If you're two, you fly one after the other.</span></li>
+        <li><b>Duo · €1,090</b><span>Two seaplanes take off together and fly the route in formation, one passenger in each, talking by radio.</span></li>
+      </ul>
+      <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+        <a class="btn btn-fly" href="/book/?tour=excellence&amp;type=duo">Book a Duo Excellence <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="link-arrow" href="/duo-flights/" style="color:var(--cream)">How Duo works <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-cream" aria-labelledby="day-title">
+    <div class="wrap cols">
+      <div>
+        <h2 class="h-section" id="day-title">How your <strong>flight goes</strong></h2>
+        <p class="lede">From the booking request to landing back on the lagoon.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Choose a date</h3><p>Send a booking request for the day you'd like to fly. We reply by WhatsApp or email to confirm your time.</p></li>
+        <li><h3>Meet us on La Prairie beach</h3><p>On the coastal road at Le Morne. You step into the lagoon and board from the water.</p></li>
+        <li><h3>Safety briefing</h3><p>Your pilot explains the flight and the safety equipment before you take off.</p></li>
+        <li><h3>Eighty minutes around the south</h3><p>Take-off from the lagoon and the underwater waterfall, then along the south coast past Souillac and Gris Gris, over Blue Bay Marine Park and Grand Port to Île aux Cerfs, and back to land where you started.</p></li>
+        <li><h3>Pay on the beach</h3><p>Once you've landed, with no deposit. Prices include the mandatory Born To Fly Club membership.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band on-sand" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="reviews-head">
+        <h2 class="h-section" id="reviews-title">From <strong>our passengers</strong></h2>
+        <div class="quote-row">
+          <p class="sources">Reviews from <a href="https://maps.app.goo.gl/nKnNvzCd6FNRGNmR8">Google</a> and <a href="https://www.tripadvisor.com/Attraction_Review-g488105-d8411148-Reviews-LagoonFlight-Le_Morne.html">Tripadvisor</a></p>
+          <div class="quote-nav" aria-label="Scroll reviews">
+            <button type="button" data-dir="-1" aria-label="Previous reviews"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+            <button type="button" data-dir="1" aria-label="Next reviews"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="quotes" id="quotes" tabindex="0" role="region" aria-label="Reviews">
+      <figure><Stars /><blockquote>Best experience ever! My girlfriend and me took the 15 min duo flight, which is enough for having the unique possibility of flying with a seaplane and getting first row seats for the famous 'underwater waterfall'.</blockquote><figcaption><b>Stemocell</b><span class="tag">15 min · Duo</span></figcaption></figure>
+      <figure><Stars /><blockquote>We had a 15-minute duo flight over Mauritius, so each of us sat in a plane with a pilot. It was a very impressive and unforgettable experience. The underwater waterfall was clearly visible during our flight.</blockquote><figcaption><b>Nadja</b><span class="tag">15 min · Duo</span></figcaption></figure>
+      <figure><Stars /><blockquote>Experience that leaves you speechless, a spectacle of nature! Friendly and very helpful staff. We did the 15 minute flight and it was magnificent, absolutely recommended!</blockquote><figcaption><b>Elisa</b><span class="tag">15 min</span></figcaption></figure>
+      <figure><Stars /><blockquote>My sister and me booked the Duo-Flight and it was just WOW… Loved every minute of the flight! The view and the feeling is stunning.</blockquote><figcaption><b>Sabine</b><span class="tag">Duo</span></figcaption></figure>
+      <figure><Stars /><blockquote>Incredible experience. A must do when visiting Mauritius. Most smooth take off and landing ever, and so amazing to come back into the lagoon after the tour.</blockquote><figcaption><b>Dan</b><span class="tag">Anniversary flight</span></figcaption></figure>
+      <figure><Stars /><blockquote>An amazing experience delivered by true professionals. I would also like to highlight the kindness and humanity of the staff.</blockquote><figcaption><b>Andreea</b><span class="tag">Google review</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="tours-band is-last on-cream" aria-labelledby="more-title">
+    <div class="wrap tours-head">
+      <h2 class="h-section" id="more-title">All our <strong>flights</strong></h2>
+      <p class="tours-sub">All our tours include the underwater waterfall. The longer the flight, the more of the coast you see after it.</p>
+    </div>
+    <TourCards />
+  </section>
+
+<Close />
+</main>
+</Base>

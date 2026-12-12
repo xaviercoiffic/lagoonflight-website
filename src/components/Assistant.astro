@@ -1,0 +1,28 @@
+---
+// AI booking assistant: the widget lives here, the agent lives in the ops platform (public chat API).
+
+---
+<aside class="assistant" id="assistant" role="dialog" aria-modal="false" aria-labelledby="assistant-title" hidden>
+  <header class="assistant-head">
+    <span class="assistant-badge"><svg aria-hidden="true"><use href="#i-ai"/></svg></span>
+    <div><h2 id="assistant-title">LagoonFLIGHT assistant</h2><p>Questions about flights, prices and booking</p></div>
+    <button class="assistant-close" type="button" aria-label="Close assistant"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </header>
+  <div class="assistant-log" aria-live="polite">
+    <p class="msg bot">Hello! I can answer questions about our seaplane flights and help you send a booking request. What would you like to know?</p>
+  </div>
+  <div class="assistant-suggest">
+    <button type="button">Which flight should I choose?</button>
+    <button type="button">How does a Duo flight work?</button>
+    <button type="button">Is my date available?</button>
+  </div>
+  <div class="assistant-offline" hidden>
+    <p>Our assistant isn't connected yet. Message us on WhatsApp and the team will reply.</p>
+    <a class="btn btn-fly" href="https://wa.me/23059752424"><svg aria-hidden="true"><use href="#i-chat"/></svg> Chat on WhatsApp</a>
+  </div>
+  <form class="assistant-form">
+    <label class="vh" for="assistant-input">Your message</label>
+    <input id="assistant-input" name="q" type="text" autocomplete="off" placeholder="Ask about flights, prices, dates…" maxlength="500">
+    <button type="submit" aria-label="Send"><svg aria-hidden="true"><use href="#i-send"/></svg></button>
+  </form>
+</aside>

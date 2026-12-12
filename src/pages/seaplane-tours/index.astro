@@ -1,0 +1,147 @@
+---
+import Base from '../../layouts/Base.astro';
+import Close from '../../components/Close.astro';
+import TourCards from '../../components/TourCards.astro';
+---
+<Base>
+<Fragment slot="head">
+<title>Seaplane tours in Mauritius: compare prices | LagoonFLIGHT</title>
+<meta name="description" content="Compare our seaplane tours from Le Morne, Mauritius: 15, 25, 40 and 80 minutes, all over the underwater waterfall. Single from €159, Duo from €368.">
+<link rel="canonical" href="https://lagoonflight.com/seaplane-tours/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Seaplane tours in Mauritius: compare all four flights | LagoonFLIGHT">
+<meta property="og:description" content="15, 25, 40 and 80 minutes from La Prairie, Le Morne. All four tours cross the underwater waterfall.">
+<meta property="og:image" content="https://lagoonflight.com/assets/img/photo/over-the-lagoon-1200.jpg">
+</Fragment>
+<Fragment slot="head-end">
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","name":"LagoonFLIGHT seaplane tours","itemListElement":[{"@type":"ListItem","position":1,"name":"Experience (15 minutes)","url":"https://lagoonflight.com/seaplane-tours/experience/"},{"@type":"ListItem","position":2,"name":"Discovery (25 minutes)","url":"https://lagoonflight.com/seaplane-tours/discovery/"},{"@type":"ListItem","position":3,"name":"Privilege (40 minutes)","url":"https://lagoonflight.com/seaplane-tours/privilege/"},{"@type":"ListItem","position":4,"name":"Excellence (80 minutes)","url":"https://lagoonflight.com/seaplane-tours/excellence/"},{"@type":"ListItem","position":5,"name":"Sunset (30 minutes)","url":"https://lagoonflight.com/seaplane-tours/sunset/"}]}
+</script>
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lagoonflight.com/"},{"@type":"ListItem","position":2,"name":"Seaplane tours"}]}
+</script>
+</Fragment>
+<main id="main">
+  <section class="page-head" aria-labelledby="page-title">
+    <div class="wrap page-head-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span aria-current="page">Seaplane tours</span></li></ol></nav>
+        <h1 class="h-page" id="page-title">Four seaplane tours, <strong>one waterfall.</strong></h1>
+      </div>
+      <div>
+        <p class="lede">All four tours start and end on the lagoon at La Prairie, Le Morne, and cross the underwater waterfall. The longer flights carry on east along the south coast.</p>
+        <p class="meta">Single or Duo · Pay on the beach</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-cream" aria-labelledby="compare-title" style="padding-top:clamp(8px,1.5vw,24px)">
+    <div class="wrap">
+      <h2 class="eyebrow" id="compare-title" style="margin:0 0 18px">Compare the tours</h2>
+      <div class="compare-wrap" tabindex="0" role="region" aria-label="Seaplane tours compared">
+        <table class="compare">
+          <thead>
+            <tr>
+              <td></td>
+              <th scope="col">Experience</th>
+              <th scope="col">Discovery</th>
+              <th scope="col" class="is-pick"><small>Most popular</small>Privilege</th>
+              <th scope="col">Excellence</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Flight time</th>
+              <td>15 minutes</td>
+              <td>25 minutes</td>
+              <td class="is-pick">40 minutes</td>
+              <td>80 minutes</td>
+            </tr>
+            <tr>
+              <th scope="row">Route</th>
+              <td>The underwater waterfall, Îlot Fourneau and Le Morne Village</td>
+              <td>Longer over the waterfall, then along the shore past Bel Ombre to Rivière des Galets</td>
+              <td class="is-pick">Higher over the waterfall, then the south coast to Souillac and the cliffs of Gris Gris</td>
+              <td>The south and south-east coast: Blue Bay Marine Park, Grand Port and Île aux Cerfs</td>
+            </tr>
+            <tr>
+              <th scope="row">Single</th>
+              <td><b>€159</b><br>per passenger</td>
+              <td><b>€205</b><br>per passenger</td>
+              <td class="is-pick"><b>€299</b><br>per passenger</td>
+              <td><b>€520</b><br>per passenger</td>
+            </tr>
+            <tr>
+              <th scope="row">Duo</th>
+              <td><b>€368</b><br>for two · two seaplanes</td>
+              <td><b>€460</b><br>for two · two seaplanes</td>
+              <td class="is-pick"><b>€648</b><br>for two · two seaplanes</td>
+              <td><b>€1,090</b><br>for two · two seaplanes</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="vh">Book</span></th>
+              <td><a class="btn btn-fly btn-sm" href="/book/?tour=experience&amp;type=single">Book<span class="vh"> Experience</span></a><br><a class="link-arrow" href="/seaplane-tours/experience/" style="margin-top:12px">Details <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></td>
+              <td><a class="btn btn-fly btn-sm" href="/book/?tour=discovery&amp;type=single">Book<span class="vh"> Discovery</span></a><br><a class="link-arrow" href="/seaplane-tours/discovery/" style="margin-top:12px">Details <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></td>
+              <td class="is-pick"><a class="btn btn-fly btn-sm" href="/book/?tour=privilege&amp;type=single">Book<span class="vh"> Privilege</span></a><br><a class="link-arrow" href="/seaplane-tours/privilege/" style="margin-top:12px">Details <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></td>
+              <td><a class="btn btn-fly btn-sm" href="/book/?tour=excellence&amp;type=single">Book<span class="vh"> Excellence</span></a><br><a class="link-arrow" href="/seaplane-tours/excellence/" style="margin-top:12px">Details <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:20px;color:var(--ink-soft);font-size:.95rem;max-width:72ch">Routes depend on the wind on the day. Prices include the mandatory Born To Fly Club membership.</p>
+    </div>
+  </section>
+
+  <section class="tours-band is-last on-cream" aria-labelledby="tours-title" style="padding-top:0">
+    <div class="wrap tours-head">
+      <h2 class="h-section" id="tours-title">Pick <strong>your flight</strong></h2>
+      <p class="tours-sub">Each page shows the full route on the map.</p>
+    </div>
+    <TourCards />
+  </section>
+
+  <section class="on-navy split" aria-labelledby="mode-title">
+    <figure class="split-photo duo-photo">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/duo-le-morne-coast-640.webp 640w, /assets/img/photo/duo-le-morne-coast-1200.webp 1200w, /assets/img/photo/duo-le-morne-coast-2000.webp 2000w" sizes="(max-width: 960px) 100vw, 50vw">
+        <img src="/assets/img/photo/duo-le-morne-coast-1200.jpg" width="2000" height="1334" alt="Two LagoonFLIGHT seaplanes flying side by side along the Le Morne coast." loading="lazy">
+      </picture>
+    </figure>
+    <div class="split-copy">
+      <h2 class="h-section" id="mode-title">Single or Duo: <strong>how you fly.</strong></h2>
+      <p class="lede">Each seaplane carries the pilot and one passenger. Every tour can be flown either way.</p>
+      <ul class="duo-steps">
+        <li><b>Single</b><span>One passenger with the pilot. If you're two, you fly one after the other.</span></li>
+        <li><b>Duo</b><span>Two seaplanes take off together and fly the route in formation, one passenger in each, talking by radio. Priced for the two of you.</span></li>
+      </ul>
+      <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+        <a class="link-arrow" href="/duo-flights/" style="color:var(--cream)">How Duo works <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-sand" aria-labelledby="sunset-title">
+    <div class="wrap cols">
+      <div>
+        <h2 class="h-section" id="sunset-title">At sunset, <strong>by waiting list.</strong></h2>
+        <p class="lede">A 30-minute flight over the south-west coast as the sun goes down, with Le Morne in silhouette.</p>
+        <p class="body" style="margin-top:18px;color:var(--ink-soft);max-width:46ch">Sunset flights depend on several factors, so they are booked through a waiting list only. We confirm availability 24 to 48 hours before the flight.</p>
+        <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px">
+          <a class="btn btn-fly" href="/waiting-list/">Join the waiting list <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="link-arrow" href="/seaplane-tours/sunset/">About Sunset <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="photo-row" style="--n:1;--ratio:3 / 2">
+        <figure>
+          <picture>
+            <source type="image/webp" srcset="/assets/img/photo/duo-sunset-640.webp 640w, /assets/img/photo/duo-sunset-1200.webp 1200w, /assets/img/photo/duo-sunset-2000.webp 2000w" sizes="(max-width: 960px) 100vw, 55vw">
+            <img src="/assets/img/photo/duo-sunset-1200.jpg" width="2000" height="1334" alt="Two LagoonFLIGHT seaplanes flying side by side over the sea in the golden light of sunset." loading="lazy">
+          </picture>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+<Close />
+</main>
+</Base>

@@ -1,0 +1,129 @@
+---
+import Base from '../../layouts/Base.astro';
+import Close from '../../components/Close.astro';
+---
+<Base>
+<Fragment slot="head">
+<title>Green Journey: respect for the lagoon | LagoonFLIGHT</title>
+<meta name="description" content="We are dedicated to sustainable tourism, minimizing environmental impact through eco-friendly practices and marine conservation efforts.">
+<link rel="canonical" href="https://lagoonflight.com/green-journey/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Green Journey - LagoonFLIGHT">
+<meta property="og:description" content="We are dedicated to sustainable tourism, minimizing environmental impact through eco-friendly practices and marine conservation efforts.">
+<meta property="og:image" content="https://lagoonflight.com/assets/img/photo/reef-split-level-1200.jpg">
+<link rel="preload" as="image" href="/assets/img/photo/reef-split-level-2000.webp" imagesrcset="/assets/img/photo/reef-split-level-640.webp 640w, /assets/img/photo/reef-split-level-1200.webp 1200w, /assets/img/photo/reef-split-level-2000.webp 2000w" imagesizes="100vw">
+</Fragment>
+<Fragment slot="head-end">
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lagoonflight.com/"},{"@type":"ListItem","position":2,"name":"About us","item":"https://lagoonflight.com/about/"},{"@type":"ListItem","position":3,"name":"Green Journey"}]}
+</script>
+</Fragment>
+<main id="main">
+  <section class="window window--page" aria-labelledby="page-title">
+    <div class="window-view" id="view">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/reef-split-level-640.webp 640w, /assets/img/photo/reef-split-level-1200.webp 1200w, /assets/img/photo/reef-split-level-2000.webp 2000w" sizes="100vw">
+        <img src="/assets/img/photo/reef-split-level-1200.jpg" width="2000" height="1334" alt="Half above, half below the surface: coral in clear lagoon water, with a LagoonFLIGHT seaplane flying low overhead." fetchpriority="high" style="object-position:70% 50%">
+      </picture>
+      <div class="hero-copy">
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/about/">About us</a></li><li><span aria-current="page">Green Journey</span></li></ol></nav>
+        <p class="hero-kicker">A green impact initiative</p>
+        <h1 id="page-title"><strong>Green Journey</strong> <span>thrills, with respect for the lagoon</span></h1>
+        <p class="hero-desc">We are dedicated to sustainable tourism: reducing our impact on the environment through eco-friendly practices and marine conservation.</p>
+        <div class="ctas">
+          <a class="btn btn-fly" href="#why">Why seaplanes <svg aria-hidden="true" style="transform:rotate(90deg)"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-line" href="/careers/">Join the team</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-cream" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <h2 class="h-section" id="intro-title">A harmony of thrills <strong>and environmental respect</strong></h2>
+        </div>
+        <div>
+          <p class="lede">We show the beauty of Mauritius from above, and we want you to see it responsibly. Our seaplanes are not just a way to get airborne: they are a way to explore the island responsibly.</p>
+          <p class="body" style="margin-top:18px;color:var(--ink-soft);max-width:56ch">Every flight takes off from and lands on the lagoon at La Prairie, and crosses the underwater waterfall off Le Morne. Here is how we look after the water we fly from.</p>
+          <p style="margin-top:28px"><a class="link-arrow" href="https://portal.dontwastegroup.com/cepEU.aspx?id=25666417&amp;s=20649833&amp;l=0&amp;b=AEAw_qvh3Ag1&amp;e=AEDN4ok23Qg1&amp;v=True&amp;z=2" rel="noopener">Our Don't Waste CEP <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+        </div>
+      </div>
+      <div style="--n:2;margin-top:clamp(56px,7vw,104px)">
+        <div class="photo-row" style="--ratio:3/2">
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="/assets/img/photo/float-over-reef-640.webp 640w, /assets/img/photo/float-over-reef-1200.webp 1200w" sizes="(max-width: 680px) 100vw, 50vw">
+              <img src="/assets/img/photo/float-over-reef-1200.jpg" width="1200" height="800" alt="A seaplane float resting on the surface of the lagoon, with coral visible below." loading="lazy">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="/assets/img/photo/le-morne-lagoon-wide-640.webp 640w, /assets/img/photo/le-morne-lagoon-wide-1200.webp 1200w" sizes="(max-width: 680px) 100vw, 50vw">
+              <img src="/assets/img/photo/le-morne-lagoon-wide-1200.jpg" width="1200" height="800" alt="The Le Morne peninsula and its turquoise lagoon seen from the air." loading="lazy">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-navy split flip" aria-labelledby="marine-title">
+    <div class="split-copy">
+      <h2 class="h-section" id="marine-title">Above the water, <strong>not in it.</strong></h2>
+      <p class="lede" style="margin-top:26px">Part of the answer is in the seaplane itself: where the propeller sits, how the floats meet the water, and what they are painted with.</p>
+      <ul class="duo-steps">
+        <li><b>Propeller</b><span>Sits above the water, so it does not disturb marine life or the underwater ecosystem.</span></li>
+        <li><b>Floats</b><span>A minimal draft keeps sediment from being stirred up over coral and aquatic habitats.</span></li>
+        <li><b>Paint</b><span>Our floats are free of toxic paints.</span></li>
+      </ul>
+      <p style="margin-top:8px"><a class="link-arrow" href="/seaplane-tours/" style="color:var(--cream)">See the tours <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+    </div>
+    <figure class="split-photo">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/underwater-takeoff-640.webp 640w, /assets/img/photo/underwater-takeoff-1200.webp 1200w, /assets/img/photo/underwater-takeoff-2000.webp 2000w" sizes="(max-width: 960px) 100vw, 50vw">
+        <img src="/assets/img/photo/underwater-takeoff-1200.jpg" width="2000" height="1334" alt="Seen from just below the surface, a seaplane's floats skim the lagoon above coral as it moves across the water." loading="lazy">
+      </picture>
+    </figure>
+  </section>
+
+  <section class="band on-sand" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="tours-head">
+        <h2 class="h-section" id="why-title">Why our seaplane flights <strong>stand out</strong></h2>
+        <p>Eight reasons, from the runway we don't need to the beach we clean every day.</p>
+      </div>
+      <div style="--n:4">
+        <ul class="points">
+          <li><h3>Natural runways</h3><p>Seaplanes need no airport. They use the water as a runway, so there is no airport to build and the coast keeps its natural beauty.</p></li>
+          <li><h3>A flight without a footprint</h3><p>Our seaplanes release no oil or harmful substances into the lagoons you fly over.</p></li>
+          <li><h3>Marine-friendly design</h3><p>With the propeller above the water, our seaplanes avoid disturbing marine life, including around the underwater waterfall near Le Morne.</p></li>
+          <li><h3>Sediment-free operation</h3><p>Seaplanes skim the surface with minimal draft, which avoids stirring up sediment over coral and aquatic habitats.</p></li>
+          <li><h3>Habitat-friendly take-offs</h3><p>Designated take-off zones create a buffer for marine life, reducing boat traffic and keeping swimmers from disturbing the ecosystem.</p></li>
+          <li><h3>Eco-conscious floats</h3><p>Free of toxic paints, our floats glide across the water without leaving a harmful trace.</p></li>
+          <li><h3>Proven elsewhere</h3><p>Seaplanes are trusted by the Washington State Department of Ecology for water quality sampling.</p></li>
+          <li><h3>Beach conservation</h3><p>Beyond the skies, we clean the beach every day, to protect marine life from pollution.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-cream" aria-labelledby="join-title">
+    <div class="wrap cols">
+      <div>
+        <h2 class="h-section" id="join-title">Join us for an <strong>eco‑conscious flight</strong></h2>
+      </div>
+      <div>
+        <p class="lede">Your seaplane flight is not just a tour. It is also a commitment to green tourism and to protecting the natural wonders of Mauritius.</p>
+        <div class="ctas" style="margin-top:28px;display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+          <a class="btn btn-fly" href="/book/">Book a flight <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="link-arrow" href="/about/">About LagoonFLIGHT <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<Close />
+</main>
+</Base>

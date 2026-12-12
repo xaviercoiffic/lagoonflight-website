@@ -1,0 +1,148 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Close from '../../../components/Close.astro';
+import RouteChart from '../../../components/RouteChart.astro';
+import Stars from '../../../components/Stars.astro';
+import TourCards from '../../../components/TourCards.astro';
+---
+<Base tour="privilege">
+<Fragment slot="head">
+<title>Privilege: 40-min seaplane tour, south coast | LagoonFLIGHT</title>
+<meta name="description" content="Our most popular seaplane tour: 40 minutes over the underwater waterfall and the wild south coast of Mauritius to Souillac. Single from €299, Duo from €648.">
+<link rel="canonical" href="https://lagoonflight.com/seaplane-tours/privilege/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privilege: 40 minutes over the waterfall and the south coast | LagoonFLIGHT">
+<meta property="og:description" content="Our most popular seaplane tour: 40 minutes over the underwater waterfall at Le Morne and along the wild south coast of Mauritius to Souillac.">
+<meta property="og:image" content="https://lagoonflight.com/assets/img/photo/south-coast-cliffs-1200.jpg">
+<link rel="preload" as="image" href="/assets/img/photo/south-coast-cliffs-2000.webp" imagesrcset="/assets/img/photo/south-coast-cliffs-640.webp 640w, /assets/img/photo/south-coast-cliffs-1200.webp 1200w, /assets/img/photo/south-coast-cliffs-2000.webp 2000w" imagesizes="100vw">
+</Fragment>
+<Fragment slot="head-end">
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Privilege seaplane tour (40 minutes)","description":"A 40-minute seaplane flight from La Prairie, Le Morne, over the underwater waterfall and along the south coast of Mauritius to Souillac and Gris Gris.","brand":{"@type":"Brand","name":"LagoonFLIGHT"},"image":"https://lagoonflight.com/assets/img/photo/south-coast-cliffs-1200.jpg","offers":[{"@type":"Offer","name":"Single","price":"299","priceCurrency":"EUR","url":"https://lagoonflight.com/book/?tour=privilege&type=single"},{"@type":"Offer","name":"Duo (two seaplanes)","price":"648","priceCurrency":"EUR","url":"https://lagoonflight.com/book/?tour=privilege&type=duo"}]}
+</script>
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lagoonflight.com/"},{"@type":"ListItem","position":2,"name":"Seaplane tours","item":"https://lagoonflight.com/seaplane-tours/"},{"@type":"ListItem","position":3,"name":"Privilege"}]}
+</script>
+</Fragment>
+<main id="main">
+  <section class="window window--page" aria-labelledby="page-title">
+    <div class="window-view" id="view">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/south-coast-cliffs-640.webp 640w, /assets/img/photo/south-coast-cliffs-1200.webp 1200w, /assets/img/photo/south-coast-cliffs-2000.webp 2000w" sizes="100vw">
+        <img src="/assets/img/photo/south-coast-cliffs-1200.jpg" width="2000" height="1498" alt="The wild south coast of Mauritius from the air: green cliffs, a rocky headland and waves breaking white on the reef." fetchpriority="high">
+      </picture>
+      <div class="hero-copy">
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seaplane-tours/">Seaplane tours</a></li><li><span aria-current="page">Privilege</span></li></ol></nav>
+        <p class="hero-kicker">40 minutes · Most popular · Single &amp; Duo</p>
+        <h1 id="page-title"><strong>Privilege</strong> <span>the wild south coast</span></h1>
+        <p class="hero-desc">Our most popular flight. Forty minutes over the wild landscape of the south coast of Mauritius to Souillac point, across several lagoons.</p>
+        <div class="ctas">
+          <a class="btn btn-fly" href="/book/?tour=privilege&amp;type=single">Book Privilege <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-line" href="#route">See the route</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-cream" aria-labelledby="about-title">
+    <div class="wrap">
+      <dl class="facts">
+        <div><dt>Flight time</dt><dd>40 min<small>La Prairie and back</small></dd></div>
+        <div><dt>Single</dt><dd>from €299<small>per passenger</small></dd></div>
+        <div><dt>Duo</dt><dd>from €648<small>for two · two seaplanes</small></dd></div>
+        <div><dt>Payment</dt><dd>On the beach<small>after landing</small></dd></div>
+      </dl>
+
+      <div class="cols" style="margin-top:clamp(64px,8vw,120px)" id="route">
+        <div>
+          <h2 class="h-section" id="about-title">Higher over the waterfall, <strong>then on to Souillac.</strong></h2>
+          <p class="lede">Forty minutes over the wild landscape and scenic views of the south coast of Mauritius, to Souillac point. You cross several lagoons of a surprising azure blue.</p>
+          <p class="body" style="margin-top:18px;color:var(--ink-soft);max-width:46ch">As a privileged witness, you also climb higher above the underwater waterfall, with more time to enjoy it and take good pictures. The route depends on the wind on the day.</p>
+        </div>
+        <div class="chart" id="chart">
+          <div class="chart-frame" role="img" aria-label="Map of the Privilege route: La Prairie, The underwater waterfall, Îlot Fourneau, Le Morne Village, Maconde, Bel Ombre, Rivière des Galets, Souillac, Gris Gris and back to La Prairie.">
+<RouteChart />
+          </div>
+          <div class="chart-meta">
+            <div>
+              <h3 data-out="title">Privilege <span>· 40 min</span></h3>
+              <ol class="route-stops" data-out="waypoints" aria-label="Route"><li class="is-base">La Prairie</li><li class="is-key">The underwater waterfall</li><li>Îlot Fourneau</li><li>Le Morne Village</li><li>Maconde</li><li>Bel Ombre</li><li>Rivière des Galets</li><li>Souillac</li><li>Gris Gris</li><li class="is-base">La Prairie</li></ol>
+            </div>
+          </div>
+          <p class="chart-hint">Swipe the map to follow the route</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-navy split" aria-labelledby="mode-title">
+    <figure class="split-photo duo-photo">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/duo-taxi-lagoon-640.webp 640w, /assets/img/photo/duo-taxi-lagoon-1200.webp 1200w, /assets/img/photo/duo-taxi-lagoon-2000.webp 2000w" sizes="(max-width: 960px) 100vw, 50vw">
+        <img src="/assets/img/photo/duo-taxi-lagoon-1200.jpg" width="2000" height="1498" alt="Two LagoonFLIGHT seaplanes side by side on the lagoon, seen from above, leaving white wakes over the reef." loading="lazy" style="object-position:60% 40%">
+      </picture>
+    </figure>
+    <div class="split-copy">
+      <h2 class="h-section" id="mode-title">Fly alone, <strong>or side by side.</strong></h2>
+      <p class="lede">Each seaplane carries the pilot and one passenger. Choose how you fly when you book.</p>
+      <ul class="duo-steps">
+        <li><b>Single · €299</b><span>One passenger with the pilot. If you're two, you fly one after the other.</span></li>
+        <li><b>Duo · €648</b><span>Two seaplanes take off together and fly the route in formation, one passenger in each, talking by radio.</span></li>
+      </ul>
+      <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+        <a class="btn btn-fly" href="/book/?tour=privilege&amp;type=duo">Book a Duo Privilege <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="link-arrow" href="/duo-flights/" style="color:var(--cream)">How Duo works <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-cream" aria-labelledby="day-title">
+    <div class="wrap cols">
+      <div>
+        <h2 class="h-section" id="day-title">How your <strong>flight goes</strong></h2>
+        <p class="lede">From the booking request to landing back on the lagoon.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Choose a date</h3><p>Send a booking request for the day you'd like to fly. We reply by WhatsApp or email to confirm your time.</p></li>
+        <li><h3>Meet us on La Prairie beach</h3><p>On the coastal road at Le Morne. You step into the lagoon and board from the water.</p></li>
+        <li><h3>Safety briefing</h3><p>Your pilot explains the flight and the safety equipment before you take off.</p></li>
+        <li><h3>Forty minutes along the south coast</h3><p>Take-off from the lagoon and the underwater waterfall from higher up, then east along the coast past Bel Ombre to Souillac and the cliffs of Gris Gris, and back to land where you started.</p></li>
+        <li><h3>Pay on the beach</h3><p>Once you've landed, with no deposit. Prices include the mandatory Born To Fly Club membership.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band on-sand" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="reviews-head">
+        <h2 class="h-section" id="reviews-title">From <strong>our passengers</strong></h2>
+        <div class="quote-row">
+          <p class="sources">Reviews from <a href="https://maps.app.goo.gl/nKnNvzCd6FNRGNmR8">Google</a> and <a href="https://www.tripadvisor.com/Attraction_Review-g488105-d8411148-Reviews-LagoonFlight-Le_Morne.html">Tripadvisor</a></p>
+          <div class="quote-nav" aria-label="Scroll reviews">
+            <button type="button" data-dir="-1" aria-label="Previous reviews"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+            <button type="button" data-dir="1" aria-label="Next reviews"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="quotes" id="quotes" tabindex="0" role="region" aria-label="Reviews">
+      <figure><Stars /><blockquote>Best experience ever! My girlfriend and me took the 15 min duo flight, which is enough for having the unique possibility of flying with a seaplane and getting first row seats for the famous 'underwater waterfall'.</blockquote><figcaption><b>Stemocell</b><span class="tag">15 min · Duo</span></figcaption></figure>
+      <figure><Stars /><blockquote>We had a 15-minute duo flight over Mauritius, so each of us sat in a plane with a pilot. It was a very impressive and unforgettable experience. The underwater waterfall was clearly visible during our flight.</blockquote><figcaption><b>Nadja</b><span class="tag">15 min · Duo</span></figcaption></figure>
+      <figure><Stars /><blockquote>Experience that leaves you speechless, a spectacle of nature! Friendly and very helpful staff. We did the 15 minute flight and it was magnificent, absolutely recommended!</blockquote><figcaption><b>Elisa</b><span class="tag">15 min</span></figcaption></figure>
+      <figure><Stars /><blockquote>My sister and me booked the Duo-Flight and it was just WOW… Loved every minute of the flight! The view and the feeling is stunning.</blockquote><figcaption><b>Sabine</b><span class="tag">Duo</span></figcaption></figure>
+      <figure><Stars /><blockquote>Incredible experience. A must do when visiting Mauritius. Most smooth take off and landing ever, and so amazing to come back into the lagoon after the tour.</blockquote><figcaption><b>Dan</b><span class="tag">Anniversary flight</span></figcaption></figure>
+      <figure><Stars /><blockquote>An amazing experience delivered by true professionals. I would also like to highlight the kindness and humanity of the staff.</blockquote><figcaption><b>Andreea</b><span class="tag">Google review</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="tours-band is-last on-cream" aria-labelledby="more-title">
+    <div class="wrap tours-head">
+      <h2 class="h-section" id="more-title">Other <strong>flights</strong></h2>
+      <p class="tours-sub">All our tours include the underwater waterfall. The longer the flight, the more of the coast you see after it.</p>
+    </div>
+    <TourCards />
+  </section>
+
+<Close />
+</main>
+</Base>

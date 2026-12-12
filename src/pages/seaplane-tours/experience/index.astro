@@ -1,0 +1,148 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Close from '../../../components/Close.astro';
+import RouteChart from '../../../components/RouteChart.astro';
+import Stars from '../../../components/Stars.astro';
+import TourCards from '../../../components/TourCards.astro';
+---
+<Base tour="experience">
+<Fragment slot="head">
+<title>Experience: 15-min waterfall seaplane tour | LagoonFLIGHT</title>
+<meta name="description" content="Take a 15-minute seaplane flight and see the amazing underwater waterfall at Le Morne, Mauritius. Single from €159, Duo from €368 for two. Pay on the beach.">
+<link rel="canonical" href="https://lagoonflight.com/seaplane-tours/experience/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Experience: 15 minutes over the underwater waterfall | LagoonFLIGHT">
+<meta property="og:description" content="Take a 15-minute seaplane flight and see the amazing underwater waterfall at Le Morne, Mauritius.">
+<meta property="og:image" content="https://lagoonflight.com/assets/img/photo/le-morne-waterfall-aerial-1200.jpg">
+<link rel="preload" as="image" href="/assets/img/photo/le-morne-waterfall-aerial-2000.webp" imagesrcset="/assets/img/photo/le-morne-waterfall-aerial-640.webp 640w, /assets/img/photo/le-morne-waterfall-aerial-1200.webp 1200w, /assets/img/photo/le-morne-waterfall-aerial-2000.webp 2000w" imagesizes="100vw">
+</Fragment>
+<Fragment slot="head-end">
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Experience seaplane tour (15 minutes)","description":"A 15-minute seaplane flight from La Prairie, Le Morne, over the underwater waterfall of Mauritius.","brand":{"@type":"Brand","name":"LagoonFLIGHT"},"image":"https://lagoonflight.com/assets/img/photo/le-morne-waterfall-aerial-1200.jpg","offers":[{"@type":"Offer","name":"Single","price":"159","priceCurrency":"EUR","url":"https://lagoonflight.com/book/?tour=experience&type=single"},{"@type":"Offer","name":"Duo (two seaplanes)","price":"368","priceCurrency":"EUR","url":"https://lagoonflight.com/book/?tour=experience&type=duo"}]}
+</script>
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lagoonflight.com/"},{"@type":"ListItem","position":2,"name":"Seaplane tours","item":"https://lagoonflight.com/seaplane-tours/"},{"@type":"ListItem","position":3,"name":"Experience"}]}
+</script>
+</Fragment>
+<main id="main">
+  <section class="window window--page" aria-labelledby="page-title">
+    <div class="window-view" id="view">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/le-morne-waterfall-aerial-640.webp 640w, /assets/img/photo/le-morne-waterfall-aerial-1200.webp 1200w, /assets/img/photo/le-morne-waterfall-aerial-2000.webp 2000w" sizes="100vw">
+        <img src="/assets/img/photo/le-morne-waterfall-aerial-1200.jpg" width="2000" height="1334" alt="The underwater waterfall off Le Morne, seen from the air: sand pouring over the edge of the reef shelf into deep blue water." fetchpriority="high">
+      </picture>
+      <div class="hero-copy">
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seaplane-tours/">Seaplane tours</a></li><li><span aria-current="page">Experience</span></li></ol></nav>
+        <p class="hero-kicker">15 minutes · Single &amp; Duo</p>
+        <h1 id="page-title"><strong>Experience</strong> <span>the underwater waterfall at its best</span></h1>
+        <p class="hero-desc">Take a 15-minute seaplane flight and see the amazing underwater waterfall at Le Morne, with take-off and landing on a calm blue lagoon.</p>
+        <div class="ctas">
+          <a class="btn btn-fly" href="/book/?tour=experience&amp;type=single">Book Experience <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-line" href="#route">See the route</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-cream" aria-labelledby="about-title">
+    <div class="wrap">
+      <dl class="facts">
+        <div><dt>Flight time</dt><dd>15 min<small>La Prairie and back</small></dd></div>
+        <div><dt>Single</dt><dd>from €159<small>per passenger</small></dd></div>
+        <div><dt>Duo</dt><dd>from €368<small>for two · two seaplanes</small></dd></div>
+        <div><dt>Payment</dt><dd>On the beach<small>after landing</small></dd></div>
+      </dl>
+
+      <div class="cols" style="margin-top:clamp(64px,8vw,120px)" id="route">
+        <div>
+          <h2 class="h-section" id="about-title">Short, and <strong>straight to the waterfall.</strong></h2>
+          <p class="lede">Fly over Mauritius and see the island's stunning scenery from above. Whether it's your first visit or you've been here before, this is an experience you won't want to miss.</p>
+          <p class="body" style="margin-top:18px;color:var(--ink-soft);max-width:46ch">All our flights include the famous underwater waterfall illusion of Le Morne. The route depends on the wind on the day.</p>
+        </div>
+        <div class="chart" id="chart">
+          <div class="chart-frame" role="img" aria-label="Map of the Experience route: La Prairie, the underwater waterfall, Îlot Fourneau, Le Morne Village and back to La Prairie.">
+<RouteChart />
+          </div>
+          <div class="chart-meta">
+            <div>
+              <h3 data-out="title">Experience <span>· 15 min</span></h3>
+              <ol class="route-stops" data-out="waypoints" aria-label="Route"><li class="is-base">La Prairie</li><li class="is-key">The underwater waterfall</li><li>Îlot Fourneau</li><li>Le Morne Village</li><li class="is-base">La Prairie</li></ol>
+            </div>
+          </div>
+          <p class="chart-hint">Swipe the map to follow the route</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-navy split" aria-labelledby="mode-title">
+    <figure class="split-photo duo-photo">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/duo-le-morne-coast-640.webp 640w, /assets/img/photo/duo-le-morne-coast-1200.webp 1200w, /assets/img/photo/duo-le-morne-coast-2000.webp 2000w" sizes="(max-width: 960px) 100vw, 50vw">
+        <img src="/assets/img/photo/duo-le-morne-coast-1200.jpg" width="2000" height="1334" alt="Two LagoonFLIGHT seaplanes flying side by side along the Le Morne coast." loading="lazy">
+      </picture>
+    </figure>
+    <div class="split-copy">
+      <h2 class="h-section" id="mode-title">Fly alone, <strong>or side by side.</strong></h2>
+      <p class="lede">Each seaplane carries the pilot and one passenger. Choose how you fly when you book.</p>
+      <ul class="duo-steps">
+        <li><b>Single · €159</b><span>One passenger with the pilot. If you're two, you fly one after the other.</span></li>
+        <li><b>Duo · €368</b><span>Two seaplanes take off together and fly the route in formation, one passenger in each, talking by radio.</span></li>
+      </ul>
+      <div class="ctas" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+        <a class="btn btn-fly" href="/book/?tour=experience&amp;type=duo">Book a Duo Experience <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="link-arrow" href="/duo-flights/" style="color:var(--cream)">How Duo works <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-cream" aria-labelledby="day-title">
+    <div class="wrap cols">
+      <div>
+        <h2 class="h-section" id="day-title">How your <strong>flight goes</strong></h2>
+        <p class="lede">From the booking request to landing back on the lagoon.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Choose a date</h3><p>Send a booking request for the day you'd like to fly. We reply by WhatsApp or email to confirm your time.</p></li>
+        <li><h3>Meet us on La Prairie beach</h3><p>On the coastal road at Le Morne. You step into the lagoon and board from the water.</p></li>
+        <li><h3>Safety briefing</h3><p>Your pilot explains the flight and the safety equipment before you take off.</p></li>
+        <li><h3>Fifteen minutes over the lagoon</h3><p>Take-off from the lagoon, the underwater waterfall from above, Îlot Fourneau and Le Morne Village, then back to land where you started.</p></li>
+        <li><h3>Pay on the beach</h3><p>Once you've landed, with no deposit. Prices include the mandatory Born To Fly Club membership.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band on-sand" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="reviews-head">
+        <h2 class="h-section" id="reviews-title">After <strong>15 minutes</strong></h2>
+        <div class="quote-row">
+          <p class="sources">Reviews from <a href="https://maps.app.goo.gl/nKnNvzCd6FNRGNmR8">Google</a> and <a href="https://www.tripadvisor.com/Attraction_Review-g488105-d8411148-Reviews-LagoonFlight-Le_Morne.html">Tripadvisor</a></p>
+          <div class="quote-nav" aria-label="Scroll reviews">
+            <button type="button" data-dir="-1" aria-label="Previous reviews"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+            <button type="button" data-dir="1" aria-label="Next reviews"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="quotes" id="quotes" tabindex="0" role="region" aria-label="Reviews">
+      <figure><Stars /><blockquote>Best experience ever! My girlfriend and me took the 15 min duo flight, which is enough for having the unique possibility of flying with a seaplane and getting first row seats for the famous 'underwater waterfall'.</blockquote><figcaption><b>Stemocell</b><span class="tag">15 min · Duo</span></figcaption></figure>
+      <figure><Stars /><blockquote>We had a 15-minute duo flight over Mauritius, so each of us sat in a plane with a pilot. It was a very impressive and unforgettable experience. The underwater waterfall was clearly visible during our flight.</blockquote><figcaption><b>Nadja</b><span class="tag">15 min · Duo</span></figcaption></figure>
+      <figure><Stars /><blockquote>Experience that leaves you speechless, a spectacle of nature! Friendly and very helpful staff. We did the 15 minute flight and it was magnificent, absolutely recommended!</blockquote><figcaption><b>Elisa</b><span class="tag">15 min</span></figcaption></figure>
+      <figure><Stars /><blockquote>My sister and me booked the Duo-Flight and it was just WOW… Loved every minute of the flight! The view and the feeling is stunning.</blockquote><figcaption><b>Sabine</b><span class="tag">Duo</span></figcaption></figure>
+      <figure><Stars /><blockquote>Incredible experience. A must do when visiting Mauritius. Most smooth take off and landing ever, and so amazing to come back into the lagoon after the tour.</blockquote><figcaption><b>Dan</b><span class="tag">Anniversary flight</span></figcaption></figure>
+      <figure><Stars /><blockquote>An amazing experience delivered by true professionals. I would also like to highlight the kindness and humanity of the staff.</blockquote><figcaption><b>Andreea</b><span class="tag">Google review</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="tours-band is-last on-cream" aria-labelledby="more-title">
+    <div class="wrap tours-head">
+      <h2 class="h-section" id="more-title">Longer <strong>flights</strong></h2>
+      <p class="tours-sub">All our tours include the underwater waterfall. The longer the flight, the more of the coast you see after it.</p>
+    </div>
+    <TourCards />
+  </section>
+
+<Close />
+</main>
+</Base>

@@ -1,0 +1,35 @@
+# Cloudflare Pages redirects: old WordPress URLs -> new URLs (301 keeps search rankings).
+/about-us                /about/                    301
+/about-us/               /about/                    301
+/safety-approach         /safety/                   301
+/safety-approach/        /safety/                   301
+/frequently-asked-questions   /faq/                 301
+/frequently-asked-questions/  /faq/                 301
+/terms-conditions        /terms/                    301
+/terms-conditions/       /terms/                    301
+/single-flights-booking  /book/                     301
+/single-flights-booking/ /book/                     301
+/duo-flights-booking     /book/?type=duo            301
+/duo-flights-booking/    /book/?type=duo            301
+/lagoonflight-seaplane-vs-helicopter-underwater-waterfall-mauritius   /blog/seaplane-vs-helicopter-underwater-waterfall/  301
+/lagoonflight-seaplane-vs-helicopter-underwater-waterfall-mauritius/  /blog/seaplane-vs-helicopter-underwater-waterfall/  301
+
+# Translated URLs from the old site (/fr/, /de/, /ru/, /it/ ...), same mapping.
+/:lang/about-us/                   /:lang/about/      301
+/:lang/safety-approach/            /:lang/safety/     301
+/:lang/frequently-asked-questions/ /:lang/faq/        301
+/:lang/terms-conditions/           /:lang/terms/      301
+/:lang/single-flights-booking/     /:lang/book/       301
+/:lang/duo-flights-booking/        /:lang/book/       301
+/:lang/lagoonflight-seaplane-vs-helicopter-underwater-waterfall-mauritius/  /:lang/blog/seaplane-vs-helicopter-underwater-waterfall/  301
+
+# Old WordPress pages and tag archives still in Google's index.
+/the-underwater-waterfallas   /blog/seaplane-tours-mauritius-underwater-waterfall-le-morne/  301
+/the-underwater-waterfallas/  /blog/seaplane-tours-mauritius-underwater-waterfall-le-morne/  301
+/tag/*                        /blog/                     301
+/cookie-policy-eu             /privacy/#cookies          301
+/cookie-policy-eu/            /privacy/#cookies          301
+/booking-received             /book/                     301
+/booking-received/            /book/                     301
+/login-designer               /                          301
+/login-designer/              /                          301

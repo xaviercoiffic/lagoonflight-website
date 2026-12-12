@@ -1,0 +1,119 @@
+---
+import Base from '../../layouts/Base.astro';
+import Close from '../../components/Close.astro';
+---
+<Base>
+<Fragment slot="head">
+<title>About LagoonFLIGHT - Seaplane tours company in Mauritius</title>
+<meta name="description" content="LagoonFLIGHT flies seaplane tours from the lagoon at La Prairie, Le Morne, through the Born To Fly Club. Meet the company, the team and the fleet.">
+<link rel="canonical" href="https://lagoonflight.com/about/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About LagoonFLIGHT - Seaplane tours company in Mauritius">
+<meta property="og:description" content="Seaplane tours from the lagoon at La Prairie, Le Morne, operated through the Born To Fly Club.">
+<meta property="og:image" content="https://lagoonflight.com/assets/img/photo/la-prairie-beach-1200.jpg">
+<link rel="preload" as="image" href="/assets/img/photo/la-prairie-beach-2000.webp" imagesrcset="/assets/img/photo/la-prairie-beach-640.webp 640w, /assets/img/photo/la-prairie-beach-1200.webp 1200w, /assets/img/photo/la-prairie-beach-2000.webp 1620w" imagesizes="100vw">
+</Fragment>
+<Fragment slot="head-end">
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"LagoonFLIGHT","legalName":"Born To Fly Ltd","url":"https://lagoonflight.com/","logo":"https://lagoonflight.com/assets/img/logo-mark.png","email":"info@lagoonflight.com","telephone":"+230 5975 2424","address":{"@type":"PostalAddress","streetAddress":"Coastal Road, La Prairie","addressLocality":"Le Morne","addressCountry":"MU"},"sameAs":["https://www.facebook.com/lagoonflight/","https://www.instagram.com/lagoonflight/","https://www.tripadvisor.com/Attraction_Review-g488105-d8411148-Reviews-LagoonFlight-Le_Morne.html"]}
+</script>
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lagoonflight.com/"},{"@type":"ListItem","position":2,"name":"About us"}]}
+</script>
+</Fragment>
+<main id="main">
+  <section class="window window--page" aria-labelledby="page-title">
+    <div class="window-view" id="view">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/la-prairie-beach-640.webp 640w, /assets/img/photo/la-prairie-beach-1200.webp 1200w, /assets/img/photo/la-prairie-beach-2000.webp 1620w" sizes="100vw">
+        <img src="/assets/img/photo/la-prairie-beach-1200.jpg" width="1620" height="1080" alt="A LagoonFLIGHT seaplane moored in the shallow lagoon at La Prairie, with a ground team member standing in the water and Le Morne Brabant behind." fetchpriority="high" style="object-position:72% 50%">
+      </picture>
+      <div class="hero-copy">
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span aria-current="page">About us</span></li></ol></nav>
+        <p class="hero-kicker">La Prairie beach · Le Morne</p>
+        <h1 id="page-title"><strong>About us</strong> <span>seaplanes on the Le Morne lagoon</span></h1>
+        <p class="hero-desc">We fly seaplanes from the lagoon at La Prairie, so you can see the lagoons and coast of Mauritius from the sky.</p>
+        <div class="ctas">
+          <a class="btn btn-fly" href="/seaplane-tours/">Our seaplane tours <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-line" href="/careers/">Join the team</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-cream" aria-labelledby="club-title">
+    <div class="wrap">
+      <dl class="facts">
+        <div><dt>Flying in Mauritius</dt><dd>11+ years<small>of seaplane operations</small></dd></div>
+        <div><dt>Flights</dt><dd>~30,000<small>completed, approximately</small></dd></div>
+        <div><dt>Fleet</dt><dd>4 seaplanes<small>all TL-3000 Sirius</small></dd></div>
+        <div><dt>Base</dt><dd>La Prairie<small>Le Morne, on the coastal road</small></dd></div>
+      </dl>
+
+      <div class="cols" style="margin-top:clamp(64px,8vw,120px)">
+        <div>
+          <p class="eyebrow">LagoonFLIGHT</p>
+          <h2 class="h-section" id="club-title">Powered by the <strong>Born To Fly Club</strong></h2>
+        </div>
+        <div>
+          <p class="lede">The company was born from a simple wish: to give locals and visitors the best way to see the coast of Mauritius and its lagoon.</p>
+          <p class="body" style="margin-top:18px;color:var(--ink-soft);max-width:56ch">We operate our seaplanes through the aviation club, the Born To Fly Club. The prices on our website for introductory seaplane flights include the mandatory club membership.</p>
+          <p class="body" style="margin-top:18px;color:var(--ink-soft);max-width:56ch">The club takes care of everything, so you can enjoy flying a seaplane over some of the most beautiful lagoons on the island.</p>
+          <p class="body" style="margin-top:18px;color:var(--ink-soft);max-width:56ch">LagoonFLIGHT is the trading name of Born To Fly Ltd.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-navy split flip" aria-labelledby="confidence-title">
+    <div class="split-copy">
+      <p class="eyebrow" style="color:var(--teal-bright)">Fly with confidence</p>
+      <h2 class="h-section" id="confidence-title">Precise, attentive <strong>and safe.</strong></h2>
+      <p class="lede" style="margin-top:26px">Every flight is built on care and professionalism: experienced pilots, and four TL-3000 Sirius seaplanes of the same type, maintained by a team that knows them well.</p>
+      <p class="safety-sub">From the moment we help you into your life jacket to the final landing on the lagoon, every detail is handled with care.</p>
+      <p style="margin-top:32px"><a class="link-arrow" href="/safety/" style="color:var(--cream)">How we approach safety <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+    </div>
+    <figure class="split-photo">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/seaplane-pontoon-640.webp 640w, /assets/img/photo/seaplane-pontoon-1200.webp 1200w, /assets/img/photo/seaplane-pontoon-2000.webp 2000w" sizes="(max-width: 960px) 100vw, 50vw">
+        <img src="/assets/img/photo/seaplane-pontoon-1200.jpg" width="2000" height="1334" alt="A LagoonFLIGHT TL-3000 Sirius seaplane on its floats at the edge of the lagoon, with a team member beside it." loading="lazy">
+      </picture>
+    </figure>
+  </section>
+
+  <section class="band on-sand" aria-labelledby="team-title">
+    <div class="wrap cols">
+      <div>
+        <h2 class="h-section" id="team-title">Our <strong>team</strong></h2>
+        <p class="lede">The people on the beach, in the cockpit and in the hangar.</p>
+        <p style="margin-top:28px"><a class="link-arrow" href="/careers/">View open positions <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+      </div>
+      <div style="--n:2">
+        <ul class="points">
+          <li><h3>Ground team</h3><p>Looks after your safety and comfort on the beach, handles the arrangements and answers your questions before you fly.</p></li>
+          <li><h3>Pilots</h3><p>From private and commercial aviation, some with thousands of hours of professional flying. Every pilot completes our own seaplane familiarisation and two check flights before flying our seaplanes on their own.</p></li>
+          <li><h3>Technical team</h3><p>Maintains our four seaplanes and has built extensive knowledge of the TL-3000 Sirius over many years. Every intervention is checked and signed off.</p></li>
+          <li><h3>Directors</h3><p>Both are experienced seaplane pilots with more than ten years of operations in Mauritius. They oversee pilot familiarisation and fly the final check flights.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="on-cream split" aria-labelledby="green-title">
+    <figure class="split-photo">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/float-over-reef-640.webp 640w, /assets/img/photo/float-over-reef-1200.webp 1200w, /assets/img/photo/float-over-reef-2000.webp 2000w" sizes="(max-width: 960px) 100vw, 50vw">
+        <img src="/assets/img/photo/float-over-reef-1200.jpg" width="2000" height="1334" alt="Half above, half below the water: a seaplane float rests on the lagoon over coral." loading="lazy">
+      </picture>
+    </figure>
+    <div class="split-copy">
+      <h2 class="h-section" id="green-title">Our <strong>green journey</strong></h2>
+      <p class="lede" style="margin-top:26px">Seaplanes need no airport: the lagoon is their runway. Beyond the skies, we clean the beach every day to protect marine life from pollution.</p>
+      <p style="margin-top:32px"><a class="link-arrow" href="/green-journey/">Learn more <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+    </div>
+  </section>
+
+<Close />
+</main>
+</Base>

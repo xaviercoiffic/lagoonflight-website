@@ -1,0 +1,262 @@
+---
+import Base from '../layouts/Base.astro';
+import Close from '../components/Close.astro';
+import RouteChart from '../components/RouteChart.astro';
+import Stars from '../components/Stars.astro';
+import TourCards from '../components/TourCards.astro';
+---
+<Base>
+<Fragment slot="head">
+<title>Seaplane Tours Mauritius, Underwater Waterfall | LagoonFLIGHT</title>
+<meta name="description" content="Seaplane tours from La Prairie, Le Morne, Mauritius. Every flight crosses the underwater waterfall. 15 to 80 minutes, Single from €159. Pay on the beach.">
+<link rel="canonical" href="https://lagoonflight.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LagoonFLIGHT - Seaplane tours above the underwater waterfall">
+<meta property="og:description" content="Explore Mauritius from above with LagoonFLIGHT. Enjoy amazing views of the Underwater Waterfall on our seaplane tours.">
+<meta property="og:image" content="https://lagoonflight.com/assets/img/photo/window-le-morne-waterfall-1200.jpg">
+<link rel="preload" as="image" href="/assets/img/photo/window-le-morne-waterfall-2000.webp" imagesrcset="/assets/img/photo/window-le-morne-waterfall-640.webp 640w, /assets/img/photo/window-le-morne-waterfall-1200.webp 1200w, /assets/img/photo/window-le-morne-waterfall-2000.webp 2000w" imagesizes="100vw">
+</Fragment>
+<Fragment slot="head-end">
+<!-- Weglot: set the project API key in assets/js/site.js (WEGLOT_KEY) -->
+<script is:inline type="application/ld+json">
+{"@context":"https://schema.org","@type":"TouristAttraction","name":"LagoonFLIGHT seaplane tours","description":"Explore Mauritius from above with LagoonFLIGHT. Enjoy amazing views of the Underwater Waterfall on our seaplane tours.","url":"https://lagoonflight.com/","telephone":"+230 5975 2424","address":{"@type":"PostalAddress","streetAddress":"Coastal Road, La Prairie","addressLocality":"Le Morne","addressCountry":"MU"},"sameAs":["https://www.facebook.com/lagoonflight/","https://www.instagram.com/lagoonflight/","https://www.tripadvisor.com/Attraction_Review-g488105-d8411148-Reviews-LagoonFlight-Le_Morne.html"]}
+</script>
+</Fragment>
+<main id="main">
+
+  <!-- The window seat -->
+  <section class="window" aria-labelledby="hero-title">
+    <div class="window-view" id="view">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/photo/window-le-morne-waterfall-640.webp 640w, /assets/img/photo/window-le-morne-waterfall-1200.webp 1200w, /assets/img/photo/window-le-morne-waterfall-2000.webp 2000w" sizes="100vw">
+        <img src="/assets/img/photo/window-le-morne-waterfall-1200.jpg" width="2000" height="1333" alt="From the seaplane window, the wing strut frames Le Morne Brabant and the underwater waterfall. Two LagoonFLIGHT seaplanes fly below in formation." fetchpriority="high" id="view-img" data-focus-x="0.4" data-focus-y="0.5">
+      </picture>
+      <div class="vid-layer" data-vimeo="520292362" aria-hidden="true"></div>
+      <div class="pins" aria-hidden="true">
+        <div class="pin" style="--i:0;--len:58px" data-x="0.462" data-y="0.255"><span class="pin-line"></span><span class="pin-dot"></span><span class="pin-label">Le Morne Brabant<small>UNESCO World Heritage</small></span></div>
+        <div class="pin" style="--i:1;--len:84px" data-x="0.575" data-y="0.53"><span class="pin-line"></span><span class="pin-dot"></span><span class="pin-label">The underwater waterfall<small>Sand and silt falling off the shelf</small></span></div>
+        <div class="pin left" style="--i:2;--len:46px" data-x="0.448" data-y="0.81"><span class="pin-line"></span><span class="pin-dot"></span><span class="pin-label">A Duo flight below us<small>Two seaplanes, one passenger each</small></span></div>
+      </div>
+      <div class="hero-copy hero-copy--center">
+        <p class="hero-kicker">Fly above the Mauritius famous</p>
+        <h1 id="hero-title"><span class="vh">Seaplane tours over the </span>Underwater Waterfall<span class="vh">, Le Morne, Mauritius</span></h1>
+        <p class="hero-sub">with LagoonFLIGHT</p>
+        <p class="hero-desc">Take off from the lagoon at La Prairie, Le Morne, in a two&#8209;seat seaplane. Every flight crosses the waterfall.</p>
+        <a class="btn btn-fly hero-cta" href="#choose">Choose your flight <svg aria-hidden="true" style="transform:rotate(90deg)"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Choose your flight -->
+  <section class="picker-band on-cream" id="choose" aria-label="Choose your flight">
+    <form class="picker" action="/book/" method="get" id="picker" aria-label="Choose your flight">
+      <fieldset class="rail-field">
+        <legend>How long do you want to fly?</legend>
+        <div class="rail" role="radiogroup" aria-label="Flight length">
+          <span class="rail-track"></span><span class="rail-fill"></span>
+          <span class="rail-zero" aria-hidden="true">0 min</span>
+          <button type="button" class="stop" role="radio" aria-checked="false" data-tour="experience" style="--at:18.75%" aria-label="Experience, 15 minutes"><span class="stop-knob"></span><span class="stop-min">15<span>min</span></span><span class="stop-name">Experience</span></button>
+          <button type="button" class="stop" role="radio" aria-checked="false" data-tour="discovery" style="--at:31.25%" aria-label="Discovery, 25 minutes"><span class="stop-knob"></span><span class="stop-min">25<span>min</span></span><span class="stop-name">Discovery</span></button>
+          <button type="button" class="stop" role="radio" aria-checked="true" data-tour="privilege" style="--at:50%" aria-label="Privilege, 40 minutes"><span class="stop-knob"></span><span class="stop-min">40<span>min</span></span><span class="stop-name">Privilege</span></button>
+          <button type="button" class="stop" role="radio" aria-checked="false" data-tour="excellence" style="--at:100%" aria-label="Excellence, 80 minutes"><span class="stop-knob"></span><span class="stop-min">80<span>min</span></span><span class="stop-name">Excellence</span></button>
+        </div>
+        <p class="rail-status" aria-live="polite" data-out="name-long">Privilege · 40 minutes</p>
+        <input type="hidden" name="tour" value="privilege">
+      </fieldset>
+
+      <div>
+        <p class="field-label" id="mode-label">Who is flying?</p>
+        <div class="mode" role="radiogroup" aria-labelledby="mode-label">
+          <button type="button" role="radio" aria-checked="true" data-mode="single">Single</button>
+          <button type="button" role="radio" aria-checked="false" data-mode="duo">Duo</button>
+        </div>
+        <p class="mode-hint" data-out="mode-hint">One passenger with the pilot. Friends fly one after the other.</p>
+        <input type="hidden" name="type" value="single">
+      </div>
+
+      <div class="quote-price" aria-live="polite">
+        <p class="amount" data-out="price"><small>from</small>€299</p>
+        <p class="per" data-out="per">per passenger</p>
+        <p class="pay"><svg aria-hidden="true"><use href="#i-beach"/></svg>Pay on the beach, on the day</p>
+      </div>
+
+      <div class="picker-go"><button class="btn btn-fly" type="submit">Book this flight <svg aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+
+    </form>
+    <p class="picker-note">Sunset flights are by waiting list only. <a href="/waiting-list/?tour=sunset">Join the list</a></p>
+  </section>
+
+  <!-- Tours -->
+  <section class="tours-band on-cream" aria-labelledby="tours-h">
+    <div class="wrap tours-head">
+      <div>
+        <p class="eyebrow">Seaplane tours activity in Mauritius</p>
+        <h2 class="h-section" id="tours-h">The <strong>LagoonFLIGHT</strong> Experience</h2>
+      </div>
+      <div>
+        <p class="tours-sub">Book your exclusive seaplane tour</p>
+        <p>Discover beautiful coastal views and secret spots from above with our seaplane tours. Enjoy a smooth and exciting flight as you see clear waters, hidden beaches, and amazing scenery from the sky.</p>
+      </div>
+    </div>
+    <TourCards />
+  </section>
+
+  <!-- The route -->
+  <section class="band route-band on-cream" aria-labelledby="route-title">
+    <div class="wrap route-grid">
+      <div class="route-copy">
+        <h2 class="h-section" id="route-title">The waterfall is <strong>only visible from the air.</strong></h2>
+        <p class="lede">Off Le Morne, sand and silt pour over the edge of an underwater shelf into the deep ocean. From above, the lagoon seems to fall into the sea.</p>
+        <p class="body">Every flight starts and ends on the lagoon at La Prairie and crosses the waterfall. Longer flights carry on east along the south coast.</p>
+        <p style="margin-top:28px"><a class="link-arrow" href="/blog/seaplane-tours-mauritius-underwater-waterfall-le-morne/">Read: the real underwater waterfall <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+      </div>
+
+      <div class="chart" id="chart">
+        <div class="chart-tabs" role="tablist" aria-label="Routes">
+          <button type="button" role="tab" aria-selected="false" data-tour="experience"><b>15</b>Experience</button>
+          <button type="button" role="tab" aria-selected="false" data-tour="discovery"><b>25</b>Discovery</button>
+          <button type="button" role="tab" aria-selected="true" data-tour="privilege"><b>40</b>Privilege</button>
+          <button type="button" role="tab" aria-selected="false" data-tour="excellence"><b>80</b>Excellence</button>
+        </div>
+        <div class="chart-frame" role="tabpanel" aria-label="Route map">
+<RouteChart />
+        </div>
+        <div class="chart-meta">
+          <div>
+            <h3 data-out="title">Privilege <span>· 40 min</span></h3>
+            <p data-out="blurb">Our most popular flight. Over the waterfall at a higher altitude, then along the south coast to Souillac and the cliffs of Gris Gris.</p>
+          </div>
+          <a class="link-arrow" data-out="href" href="/seaplane-tours/privilege/">See this flight <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <p class="chart-hint">Swipe the map to follow the route</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Duo -->
+  <section class="on-navy split" aria-labelledby="duo-title">
+      <div class="split-photo duo-photo">
+        <picture>
+          <source type="image/webp" srcset="/assets/img/photo/duo-le-morne-cliff-640.webp 640w, /assets/img/photo/duo-le-morne-cliff-1200.webp 1200w, /assets/img/photo/duo-le-morne-cliff-2000.webp 2000w" sizes="(max-width: 960px) 100vw, 50vw">
+          <img src="/assets/img/photo/duo-le-morne-cliff-1200.jpg" width="2000" height="1334" alt="Two LagoonFLIGHT seaplanes flying side by side past the cliffs of Le Morne Brabant." loading="lazy">
+        </picture>
+      </div>
+      <div class="split-copy duo-copy">
+        <h2 class="h-section" id="duo-title">Two passengers. <strong>Two seaplanes. One flight.</strong></h2>
+        <p class="lede">Our seaplanes seat one passenger beside the pilot. On a Duo, you and your partner fly side by side in formation, watch each other in the sky, and talk by radio the whole way.</p>
+        <p class="duo-note">A Duo is priced per pair: from €368 for two, because a second seaplane and pilot fly alongside you.</p>
+        <ol class="duo-steps">
+          <li><b>Single</b><span>One passenger at a time. If you're two, you fly one after the other.</span></li>
+          <li><b>Duo</b><span>Two seaplanes take off together and fly the same route in formation.</span></li>
+        </ol>
+        <div class="ctas">
+          <a class="btn btn-fly" href="/book/?tour=privilege&amp;type=duo">Book a Duo flight <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="link-arrow" href="/duo-flights/" style="color:var(--cream)">How Duo works <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+  </section>
+
+  <!-- Practical answers -->
+  <section class="band on-cream" aria-labelledby="practical-title">
+    <div class="wrap">
+      <div class="practical-head">
+        <div class="loop-head">
+          <h2 class="h-section" id="practical-title">Before <strong>you fly</strong></h2>
+          <svg class="loop-plane" viewBox="0 0 256 112" aria-hidden="true" focusable="false">
+            <path class="loop-guide" d="M4 100 C 46 100 84 94 112 80 C 150 60 164 20 136 16 C 106 12 98 56 128 70 C 160 84 204 70 248 30"/>
+            <path class="loop-trail" d="M4 100 C 46 100 84 94 112 80 C 150 60 164 20 136 16 C 106 12 98 56 128 70 C 160 84 204 70 248 30" pathLength="1">
+              <animate attributeName="stroke-dashoffset" values="1;0;0;0" keyTimes="0;.72;.9;1" dur="5s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.72;.9;1" dur="5s" repeatCount="indefinite"/>
+            </path>
+            <g class="loop-craft">
+              <g transform="scale(1.15)">
+                <path class="lp-wing" d="M-3 -1.5 L3 -1.5 L0 -9 L-4.5 -9 Z"/>
+                <path class="lp-body" d="M-12 -1.6 L5 -3 Q10.5 -2.6 11 0 Q10.5 2.4 5 2.6 L-10 1.8 Z"/>
+                <path class="lp-tail" d="M-12 -1.6 L-14 -7.5 L-10.5 -7.5 L-7.5 -2 Z"/>
+                <path class="lp-float" d="M-6 5.5 L6 5.5 Q8.5 5.5 8.5 4.2 L-6 4.2 Z M-3 2 L-3 4.2 M3 2 L3 4.2"/>
+                <circle class="lp-prop" cx="11.6" cy="0" r=".9"/>
+              </g>
+              <animateMotion dur="5s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0" keyTimes="0;.72;.9;1" path="M4 100 C 46 100 84 94 112 80 C 150 60 164 20 136 16 C 106 12 98 56 128 70 C 160 84 204 70 248 30"/>
+              <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.72;.76;1" dur="5s" repeatCount="indefinite"/>
+            </g>
+          </svg>
+        </div>
+        <p class="lede">The questions we answer on the beach every day.</p>
+      </div>
+      <dl class="qa">
+        <div><dt>How do I pay?</dt><dd><strong>On the beach, on the day of your flight</strong>, with no deposit. Prices include the mandatory Born To Fly Club membership.</dd></div>
+        <div><dt>What if the weather turns?</dt><dd>Your pilot decides. If we cancel for weather or safety, <strong>we reschedule you or refund you in full.</strong></dd></div>
+        <div><dt>Is there a weight limit?</dt><dd>Yes. Each seaplane carries the pilot and <strong>one passenger of up to 100 kg.</strong></dd></div>
+        <div><dt>Can children fly?</dt><dd>Yes, <strong>from 1 metre tall.</strong> They fly alone with the pilot, as there is one passenger per seaplane.</dd></div>
+        <div><dt>Where do we meet?</dt><dd>On <strong>La Prairie beach, Le Morne</strong>, on the coastal road. You step into the lagoon and board from the water.</dd></div>
+        <div><dt>When is my time confirmed?</dt><dd>You choose the date when you book. <strong>We confirm the time</strong> by WhatsApp or email. Please send one request per party.</dd></div>
+      </dl>
+      <p style="margin-top:36px"><a class="link-arrow" href="/faq/">All questions <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+    </div>
+  </section>
+
+  <!-- Safety -->
+  <section class="on-navy split flip" aria-labelledby="safety-title" style="border-top:1px solid var(--navy-line)">
+      <div class="split-copy safety-copy">
+        <h2 class="vh" id="safety-title">How we approach safety</h2>
+        <p class="safety-statement">More than <b>11 years</b> over this lagoon. About <b>30,000 flights.</b> <b>Four</b> identical TL-3000 Sirius seaplanes, inspected by the Department of Civil Aviation <b>at least four times a year.</b></p>
+        <p class="safety-sub">Every passenger gets a safety briefing and a life jacket before boarding. Any pilot can wait, delay or cancel a flight when conditions aren't right, and a flight is never kept just to stay on schedule.</p>
+        <a class="link-arrow" href="/safety/">How we approach safety <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <figure class="split-photo safety-photo" style="margin:0">
+          <picture>
+            <source type="image/webp" srcset="/assets/img/photo/seaplane-landing-spray-640.webp 640w, /assets/img/photo/seaplane-landing-spray-1200.webp 1200w" sizes="(max-width: 960px) 100vw, 50vw">
+            <img src="/assets/img/photo/seaplane-landing-spray-1200.jpg" width="2000" height="1334" alt="A LagoonFLIGHT seaplane touching down on the lagoon, spray rising from its floats." loading="lazy">
+          </picture>
+      </figure>
+  </section>
+
+  <!-- Reviews -->
+  <section class="band on-sand" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="reviews-head">
+        <h2 class="h-section" id="reviews-title">From <strong>our passengers</strong></h2>
+        <div class="quote-row">
+          <p class="sources">Reviews from <a href="https://maps.app.goo.gl/nKnNvzCd6FNRGNmR8">Google</a> and <a href="https://www.tripadvisor.com/Attraction_Review-g488105-d8411148-Reviews-LagoonFlight-Le_Morne.html">Tripadvisor</a></p>
+          <div class="quote-nav" aria-label="Scroll reviews">
+            <button type="button" data-dir="-1" aria-label="Previous reviews"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+            <button type="button" data-dir="1" aria-label="Next reviews"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="quotes" id="quotes" tabindex="0" role="region" aria-label="Reviews">
+        <figure><Stars /><blockquote>We had a 15-minute duo flight over Mauritius, so each of us sat in a plane with a pilot. The pilots explain everything in detail about safety, and from above they explain what you can see and where. The underwater waterfall was clearly visible. My husband and I were able to communicate via microphone during the flight.</blockquote><figcaption><b>Nadja</b><span class="tag">15 min · Duo</span></figcaption></figure>
+        <figure><Stars /><blockquote>Our first flight was cancelled because of bad weather, but the team tried everything to get us airborne the next possible day. We were allowed to take as many pictures as we wanted, and the pilot even let me fly a few minutes.</blockquote><figcaption><b>Stemocell</b><span class="tag">15 min · Duo</span></figcaption></figure>
+        <figure><Stars /><blockquote>Lovely friendly crew, and the pilot was highly skilled, warm and great at pointing out places of interest. The smoothest take-off and landing ever, and so amazing to come back into the lagoon after the tour. It made our wedding anniversary.</blockquote><figcaption><b>Dan</b><span class="tag">Anniversary flight</span></figcaption></figure>
+        <figure><Stars /><blockquote>My sister and I booked the Duo flight and it was just WOW. Loved every minute. Big thank you to the whole team, especially Flo and Hugo, our pilots, who were super relaxed and lots of fun to fly with.</blockquote><figcaption><b>Sabine</b><span class="tag">Duo</span></figcaption></figure>
+        <figure><Stars /><blockquote>An experience that leaves you speechless. Friendly and very helpful staff, and a very convenient shuttle that picks you up and takes you back to the hotel. We did the 15-minute flight and it was magnificent.</blockquote><figcaption><b>Elisa</b><span class="tag">15 min</span></figcaption></figure>
+        <figure><Stars /><blockquote>An amazing experience delivered by true professionals. When we found ourselves with our car keys locked inside, they went above and beyond to connect us with local help and made sure everything was resolved.</blockquote><figcaption><b>Andreea</b><span class="tag">Seaplane tour</span></figcaption></figure>
+      </div>
+  </section>
+
+  <!-- Journal -->
+  <section class="journal-band on-cream" aria-labelledby="journal-title">
+    <div class="wrap journal-wrap">
+      <div class="journal-head">
+        <h2 class="h-sub" id="journal-title">From <strong>the journal</strong></h2>
+        <a class="link-arrow" href="/blog/">All articles <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="journal">
+        <a class="post" href="/blog/seaplane-tours-mauritius-underwater-waterfall-le-morne/">
+          <div class="ph"><picture><source type="image/webp" srcset="/assets/img/photo/le-morne-waterfall-aerial-640.webp 640w, /assets/img/photo/le-morne-waterfall-aerial-1200.webp 1200w" sizes="200px"><img src="/assets/img/photo/le-morne-waterfall-aerial-640.jpg" width="2000" height="1333" alt="Aerial view of the underwater waterfall off Le Morne, taken on a Duo flight." loading="lazy"></picture></div>
+          <div><time datetime="2026-01-09">9 January 2026</time><h3>The real underwater waterfall of Mauritius, located in Le Morne</h3></div>
+        </a>
+        <a class="post" href="/blog/seaplane-vs-helicopter-underwater-waterfall/">
+          <div class="ph"><picture><source type="image/webp" srcset="/assets/img/photo/cabin-view-le-morne-640.webp 640w, /assets/img/photo/cabin-view-le-morne-1200.webp 1200w" sizes="200px"><img src="/assets/img/photo/cabin-view-le-morne-640.jpg" width="2000" height="1333" alt="Le Morne peninsula and its reef seen through the seaplane window." loading="lazy"></picture></div>
+          <div><time datetime="2026-01-01">1 January 2026</time><h3>5 reasons to choose a seaplane over a helicopter to see the underwater waterfall</h3></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Close -->
+<Close />
+</main>
+</Base>

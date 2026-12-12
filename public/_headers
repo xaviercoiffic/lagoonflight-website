@@ -1,0 +1,22 @@
+# Cloudflare Pages headers.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Frame-Options: SAMEORIGIN
+
+# CSS/JS are linked with ?v=<hash> and fonts never change: cache for a year.
+/assets/css/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/js/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images may be replaced under the same name: a week.
+/assets/img/*
+  Cache-Control: public, max-age=604800
+
+# Pages: always revalidate so a deploy shows immediately.
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
