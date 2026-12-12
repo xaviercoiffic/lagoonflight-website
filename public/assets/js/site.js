@@ -82,8 +82,21 @@
       b.classList.toggle('is-passed', bt.min < t.min);
       b.tabIndex = b.dataset.tour === state.tour ? 0 : -1;
     });
-    const fill = $('.rail-fill');
-    if (fill) fill.style.setProperty('--fill', (t.min / 80).toFixed(4));
+    const rail = $('.rail');
+    if (rail) {
+      const was = parseFloat(rail.style.getPropertyValue('--fill')), now = t.min / 80;
+      rail.style.setProperty('--fill', now.toFixed(4));
+      // the seaplane hops to the new stop, facing the way it flies, then turns back to face right
+      const plane = $('.rail-plane');
+      if (plane && !isNaN(was) && was !== now) {
+        plane.classList.remove('is-flying');
+        plane.classList.toggle('is-back', now < was);
+        void plane.offsetWidth;
+        plane.classList.add('is-flying');
+        clearTimeout(plane._t);
+        plane._t = setTimeout(() => plane.classList.remove('is-flying', 'is-back'), 760);
+      }
+    }
     $$('.mode [data-mode]').forEach(b => {
       b.setAttribute('aria-checked', String(b.dataset.mode === state.mode));
       b.tabIndex = b.dataset.mode === state.mode ? 0 : -1;
