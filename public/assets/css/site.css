@@ -1281,7 +1281,7 @@ body[data-tour="excellence"] .tour-card:has(a[href="/seaplane-tours/excellence/"
 /* Three-item point grids: 3 → 1, never 2 + an orphan. */
 @media (max-width: 1100px) and (min-width: 681px) { .points:has(> :nth-child(3):last-child) { --n: 3; } }
 /* Section heads share the .cols tracks, so right-hand copy starts on one line down the page. */
-@media (min-width: 961px) { .tours-head { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(32px, 6vw, 96px); } .tours-head > div:last-child { justify-self: end; max-width: 50ch; } }
+@media (min-width: 961px) { .tours-head { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(32px, 6vw, 96px); } .tours-head > :last-child:not(:first-child), .practical-head > :last-child:not(:first-child) { justify-self: end; max-width: 50ch; } }
 /* Headings wrap in balanced lines (no dangling "A" or lone words). */
 .h-section, .h-page, .close-copy h2 { text-wrap: balance; }
 /* Page-head action sits at the right edge of its column. */
