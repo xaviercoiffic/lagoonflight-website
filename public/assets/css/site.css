@@ -218,17 +218,17 @@ p { margin: 0; text-wrap: pretty; }
 .picker fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .picker legend, .picker .field-label { font: 700 .8rem/1 var(--body); color: var(--ink-soft); letter-spacing: .02em; margin-bottom: 14px; padding: 0; }
 
-.rail { position: relative; height: 92px; margin-right: 28px; }
+.rail { position: relative; height: 92px; margin-right: 40px; }
 .rail-track { position: absolute; left: 0; right: 0; top: 23px; height: 4px; border-radius: 2px; background: var(--line); }
 .rail-fill { position: absolute; left: 0; right: 0; top: 23px; height: 4px; border-radius: 2px; background: repeating-linear-gradient(90deg, var(--teal) 0 12px, transparent 12px 19px); clip-path: inset(0 calc((1 - var(--fill, .5)) * 100%) 0 0); transition: clip-path .7s var(--ease-out); }
 /* The seaplane sits with its floats on the line at the chosen flight and hops along when it changes. */
-.rail-plane { position: absolute; z-index: 2; top: -11px; left: calc(var(--fill, .5) * 100%); width: 62px; transform: translateX(-50%); pointer-events: none; transition: left .7s var(--ease-out); }
-.rail-plane svg { display: block; width: 100%; height: auto; overflow: visible; transform-origin: 50% 90%; animation: plane-bob 3.2s ease-in-out infinite; }
-.rail-plane.is-back svg { scale: -1 1; }
-.rail-plane.is-flying svg { animation: plane-hop .7s var(--ease-out); }
+.rail-plane { position: absolute; z-index: 2; top: -10px; left: calc(var(--fill, .5) * 100%); width: 96px; transform: translateX(-62%); pointer-events: none; transition: left .7s var(--ease-out); }
+.rail-plane img { display: block; width: 100%; height: auto; transform-origin: 62% 85%; animation: plane-bob 3.2s ease-in-out infinite; }
+.rail-plane.is-back img { scale: -1 1; }
+.rail-plane.is-flying img { animation: plane-hop .7s var(--ease-out); }
 @keyframes plane-bob { 50% { transform: translateY(-1.5px) rotate(-1.5deg); } }
 @keyframes plane-hop { 0% { transform: none; } 35% { transform: translateY(-16px) rotate(-9deg); } 75% { transform: translateY(-4px) rotate(2deg); } 100% { transform: none; } }
-.rail-zero { position: absolute; left: 0; top: 0; font: 600 .72rem/1 var(--body); color: var(--ink-soft); }
+.rail-zero { position: absolute; left: 0; top: 44px; font: 600 .72rem/1 var(--body); color: var(--ink-soft); }
 .stop {
   position: absolute; top: 0; left: var(--at); transform: translateX(-50%);
   display: flex; flex-direction: column; align-items: center; gap: 0;
@@ -633,8 +633,8 @@ html.lenis, html.lenis body { height: auto; scroll-behavior: auto; }
   .quote-price .amount { font-size: 1.9rem; }
   .quote-price .pay { justify-content: flex-end; }
   .picker .btn { grid-column: 1 / -1; min-height: 56px; }
-  .rail { margin-right: 22px; }
-  .rail-plane { width: 46px; top: -1px; }
+  .rail { margin-right: 28px; }
+  .rail-plane { width: 70px; top: -1px; }
   .stop-name { display: none; }
   .picker .rail-status { position: static; width: auto; height: auto; overflow: visible; clip: auto; white-space: normal; }
   .chart-frame { overflow-x: auto; }

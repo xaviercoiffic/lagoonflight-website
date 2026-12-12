@@ -41,7 +41,13 @@ export default function lagoon() {
         };
         for (const p of pages) {
           const html = readFileSync(p, 'utf8');
-          const next = html.replace(/(href|src)="(\/assets\/[^"?]+\.(?:css|js))"/g, (m, a, u) => `${a}="${bust(u)}"`);
+          const next = html.replace(/(href|src)="(\/assets\/[^"?]+\.(?:css|js))"/g, (m, a, u) => `${a}="${bust(u)}"`)
+            // links to other sites open in a new tab (lagoonflight.com itself stays in the same tab)
+            .replace(/<a\b[^>]*\bhref="https?:\/\/(?!(?:www\.)?lagoonflight\.com)[^"]*"[^>]*>/g, tag => {
+              if (/\btarget=/.test(tag)) return tag;
+              tag = /\brel="/.test(tag) ? (/\bnoopener\b/.test(tag) ? tag : tag.replace(/\brel="/, 'rel="noopener ')) : tag.replace(/>$/, ' rel="noopener">');
+              return tag.replace(/>$/, ' target="_blank">');
+            });
           if (next !== html) writeFileSync(p, next);
         }
 
